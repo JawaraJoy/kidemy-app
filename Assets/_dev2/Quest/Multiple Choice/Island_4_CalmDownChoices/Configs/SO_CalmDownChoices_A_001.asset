@@ -15,40 +15,43 @@ MonoBehaviour:
   m_Id: CalmDownChoices_A_001
   m_Title: Calm Down Choices
   m_Category: 3
-  m_Character: {fileID: 11400000, guid: 7300581e70cc4a4449ab43d226480236, type: 2}
+  m_Character: {fileID: 11400000, guid: a4ea7451d0e445641b898e311491bed9, type: 2}
   m_ImagePrefab: {fileID: 0}
   m_ConstraintCount: 0
   m_MultipleQuestImages: []
   m_Question:
     m_Image: {fileID: 21300001, guid: 4a034b5edfc455b8be02eb0fc13629b0, type: 3}
-    m_Text: "Which is the calm choice?"
+    m_Text: Which is the calm choice?
     m_FormatedText: {fileID: 0}
     m_ImageColor: {r: 1, g: 1, b: 1, a: 1}
     m_Color: {r: 1, g: 1, b: 1, a: 1}
     m_UseTextColor: 0
     m_TextColor: {r: 1, g: 1, b: 1, a: 1}
-    m_Audio: {fileID: 8300000, guid: bcf2dc16d947a51b4f6cde361e3ecfed, type: 3}
+    m_Audio: {fileID: 8300000, guid: d87cda5b239d38f4e91597916fcea251, type: 3}
   m_AutoSubmit: 0
   m_Score: 10
   m_TresholdTime: 0
+  m_RepeatSoundQuest: 1
+  m_SoundQuest: {fileID: 0}
+  m_HowManySoundConfig: {fileID: 0}
   m_Choices:
   - m_Image: {fileID: 21300001, guid: d4e87fdf3190871f16bf990570738c74, type: 3}
-    m_Text: "Take deep breaths"
+    m_Text: Take deep breaths
     m_FormatedText: {fileID: 0}
     m_ImageColor: {r: 1, g: 1, b: 1, a: 1}
     m_Color: {r: 1, g: 1, b: 1, a: 1}
     m_UseTextColor: 0
     m_TextColor: {r: 1, g: 1, b: 1, a: 1}
-    m_Audio: {fileID: 0}
+    m_Audio: {fileID: 8300000, guid: f4f32a00fae5c35448c843992826932b, type: 3}
     m_IsAnswer: 1
   - m_Image: {fileID: 21300001, guid: 92da5f684cf8f9387f4fe7ce95985919, type: 3}
-    m_Text: "Throw the blocks"
+    m_Text: Throw the blocks
     m_FormatedText: {fileID: 0}
     m_ImageColor: {r: 1, g: 1, b: 1, a: 1}
     m_Color: {r: 1, g: 1, b: 1, a: 1}
     m_UseTextColor: 0
     m_TextColor: {r: 1, g: 1, b: 1, a: 1}
-    m_Audio: {fileID: 0}
+    m_Audio: {fileID: 8300000, guid: ec8dd2cd407468440995dcb9afa95f0d, type: 3}
     m_IsAnswer: 0
   m_Timer: 0
   m_RandomizeChoice: 0

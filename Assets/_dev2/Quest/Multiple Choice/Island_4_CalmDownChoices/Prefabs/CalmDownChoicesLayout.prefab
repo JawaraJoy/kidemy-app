@@ -93,7 +93,7 @@ MonoBehaviour:
   m_StartCorner: 0
   m_StartAxis: 0
   m_CellSize: {x: 465, y: 146}
-  m_Spacing: {x: 20, y: 20}
+  m_Spacing: {x: 20, y: 34}
   m_Constraint: 1
   m_ConstraintCount: 1
 --- !u!1 &2176500331755946018
@@ -248,10 +248,10 @@ MonoBehaviour:
   m_Padding:
     m_Left: 0
     m_Right: 0
-    m_Top: 0
+    m_Top: 108
     m_Bottom: 0
   m_ChildAlignment: 4
-  m_Spacing: 40
+  m_Spacing: 68
   m_ChildForceExpandWidth: 1
   m_ChildForceExpandHeight: 1
   m_ChildControlWidth: 0
@@ -305,9 +305,9 @@ MonoBehaviour:
   m_GameObject: {fileID: 5788191407297288605}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 87b9658513028e33784187c55760cc04, type: 3}
+  m_Script: {fileID: 11500000, guid: 23d3fa97e2414ccf906301b13ec8b6c3, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::EduGame.QuestMultipleChoices
+  m_EditorClassIdentifier: Assembly-CSharp::Rush.Kidemy.CalmDownChoicesQuest
   m_Data: {fileID: 0}
   m_Background: {fileID: 0}
   m_Color: {r: 0.74509805, g: 0.6313726, b: 0.6313726, a: 0}
@@ -556,12 +556,6 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 4593433973833172433, guid: 8623b87ac000ea249abca1e34e40a11c, type: 3}
       insertIndex: -1
       addedObject: {fileID: 7761161389041737160}
-    - targetCorrespondingSourceObject: {fileID: 4593433973833172433, guid: 8623b87ac000ea249abca1e34e40a11c, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 2144785067860335274}
-    - targetCorrespondingSourceObject: {fileID: 4593433973833172433, guid: 8623b87ac000ea249abca1e34e40a11c, type: 3}
-      insertIndex: -1
-      addedObject: {fileID: 72445158416018346}
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 8623b87ac000ea249abca1e34e40a11c, type: 3}
 --- !u!224 &8944523567316754083 stripped

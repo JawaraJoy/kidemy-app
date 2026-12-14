@@ -51,10 +51,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::EduGame.QuestMultipleChoices
   m_Data: {fileID: 11400000, guid: 2938cef36aae491e98e2df6664bfb135, type: 2}
-  m_Background: {fileID: 21300000, guid: f3f025012964be84e8901369f9eff94b, type: 3}
+  m_Background: {fileID: 21300000, guid: 0bc67f436810ee841a93de47682a6c0c, type: 3}
   m_Color: {r: 0, g: 0, b: 0, a: 0}
   m_NpcController: {fileID: 0}
-  m_Character: {fileID: 11400000, guid: 7300581e70cc4a4449ab43d226480236, type: 2}
+  m_Character: {fileID: 11400000, guid: a4ea7451d0e445641b898e311491bed9, type: 2}
   m_Score: 10
   m_MultipleImagesQuestionContainer: {fileID: 0}
   m_QuestionImage: {fileID: 8138072891268772878}

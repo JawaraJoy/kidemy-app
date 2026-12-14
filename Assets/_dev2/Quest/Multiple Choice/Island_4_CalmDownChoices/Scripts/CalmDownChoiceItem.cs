@@ -10,6 +10,8 @@ namespace Rush.Kidemy
 
         [SerializeField] private AudioClip m_RejectSound;
 
+        public RectTransform TutorialTarget => m_Image ? m_Image.rectTransform : Rect;
+
         public override void OnClick()
         {
             if (m_Choice == null || !Button || !Button.IsInteractable() || Host == null)

@@ -13,10 +13,8 @@ MonoBehaviour:
   m_Name: VoiceAsset
   m_EditorClassIdentifier: Assembly-CSharp::EduGame.VoiceAsset
   m_NameVoice: Loppihastheball
-  m_Text: 'Loppi has the ball. Melo is next in the passing
-
-    line. Who goes next?'
+  m_Text: hello everyone
   m_CharacterConfig: {fileID: 11400000, guid: 6a4383fb892482c459d54ad433ce9b44, type: 2}
-  m_AudioClip: {fileID: 8300000, guid: 53e4c8fbece93f34895c1a1a1c6b2114, type: 3}
-  m_ApiToken: 
+  m_AudioClip: {fileID: 8300000, guid: f7d9fbfafcde514418798d744838c2dc, type: 3}
+  m_ApiToken: https://kimee-ai-stg.linkit360.ai/v1/api/audio/generate
   m_IsGenerating: 0

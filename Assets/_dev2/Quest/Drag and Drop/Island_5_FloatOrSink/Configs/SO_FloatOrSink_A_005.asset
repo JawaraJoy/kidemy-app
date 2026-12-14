@@ -27,7 +27,7 @@ MonoBehaviour:
     m_Color: {r: 1, g: 1, b: 1, a: 1}
     m_UseTextColor: 0
     m_TextColor: {r: 1, g: 1, b: 1, a: 1}
-    m_Audio: {fileID: 8300000, guid: 21350dcc5d429ae3d999580b29b1ad7a, type: 3}
+    m_Audio: {fileID: 8300000, guid: b0d9473e2661df94aaecfe5e416bc2bd, type: 3}
   m_AutoSubmit: 1
   m_Score: 10
   m_TresholdTime: 0
@@ -40,7 +40,7 @@ MonoBehaviour:
       m_Color: {r: 1, g: 1, b: 1, a: 1}
       m_UseTextColor: 0
       m_TextColor: {r: 1, g: 1, b: 1, a: 1}
-      m_Audio: {fileID: 0}
+      m_Audio: {fileID: 8300000, guid: 431f81db08237be4a8bab813cd3cf4e3, type: 3}
     m_Limit: 1
     m_Labels:
     - m_Image: {fileID: 21300001, guid: 4cb534827935f1037a4bf1b290369e56, type: 3}
@@ -50,7 +50,7 @@ MonoBehaviour:
       m_Color: {r: 1, g: 1, b: 1, a: 1}
       m_UseTextColor: 0
       m_TextColor: {r: 1, g: 1, b: 1, a: 1}
-      m_Audio: {fileID: 0}
+      m_Audio: {fileID: 8300000, guid: 0216aae8bd08e494c985faee11d6d832, type: 3}
   - m_Label:
       m_Image: {fileID: 21300001, guid: 3454ffb65d1c3d594616b46134712917, type: 3}
       m_Text: "Sink"
@@ -59,7 +59,7 @@ MonoBehaviour:
       m_Color: {r: 1, g: 1, b: 1, a: 1}
       m_UseTextColor: 0
       m_TextColor: {r: 1, g: 1, b: 1, a: 1}
-      m_Audio: {fileID: 0}
+      m_Audio: {fileID: 8300000, guid: aefb4f80042439345993f9eda591c19f, type: 3}
     m_Limit: 1
     m_Labels: []
   m_RandomizeChoice: 0
