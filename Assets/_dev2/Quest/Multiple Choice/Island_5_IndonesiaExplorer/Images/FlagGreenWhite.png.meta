@@ -1,0 +1,3512 @@
+fileFormatVersion: 2
+guid: 288dae8d08e677c4cb6a3c8bf2742f9a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7833136741812178214
+    second: FlagGreenWhite_0
+  - first:
+      213: -2599434009212134379
+    second: FlagGreenWhite_1
+  - first:
+      213: -807227825764185109
+    second: FlagGreenWhite_2
+  - first:
+      213: 6994424699597944704
+    second: FlagGreenWhite_3
+  - first:
+      213: -2477553730157268312
+    second: FlagGreenWhite_4
+  - first:
+      213: 6785057095477192794
+    second: FlagGreenWhite_5
+  - first:
+      213: 8377416228307193730
+    second: FlagGreenWhite_6
+  - first:
+      213: -6954913227743659936
+    second: FlagGreenWhite_7
+  - first:
+      213: -5396248874435290104
+    second: FlagGreenWhite_8
+  - first:
+      213: 2395705026883347943
+    second: FlagGreenWhite_9
+  - first:
+      213: -6195933634276876917
+    second: FlagGreenWhite_10
+  - first:
+      213: -3948677368111762398
+    second: FlagGreenWhite_11
+  - first:
+      213: 2130437656551519486
+    second: FlagGreenWhite_12
+  - first:
+      213: 1211655012896191667
+    second: FlagGreenWhite_13
+  - first:
+      213: -3647496565391484795
+    second: FlagGreenWhite_14
+  - first:
+      213: 900027270598389421
+    second: FlagGreenWhite_15
+  - first:
+      213: -2323405718610973655
+    second: FlagGreenWhite_16
+  - first:
+      213: 2651995867360248950
+    second: FlagGreenWhite_17
+  - first:
+      213: -2658634671247651549
+    second: FlagGreenWhite_18
+  - first:
+      213: -785691475529996225
+    second: FlagGreenWhite_19
+  - first:
+      213: -7386988052039627388
+    second: FlagGreenWhite_20
+  - first:
+      213: -7298827215090829528
+    second: FlagGreenWhite_21
+  - first:
+      213: 7447997854102599714
+    second: FlagGreenWhite_22
+  - first:
+      213: -6457630475925110875
+    second: FlagGreenWhite_23
+  - first:
+      213: 4447594837925052722
+    second: FlagGreenWhite_24
+  - first:
+      213: -6744585116865546512
+    second: FlagGreenWhite_25
+  - first:
+      213: 3005457058855981602
+    second: FlagGreenWhite_26
+  - first:
+      213: 8231569820070590584
+    second: FlagGreenWhite_27
+  - first:
+      213: -2299587411197022266
+    second: FlagGreenWhite_28
+  - first:
+      213: 3883210011286395901
+    second: FlagGreenWhite_29
+  - first:
+      213: 2015413353713531469
+    second: FlagGreenWhite_30
+  - first:
+      213: -6961749471172356360
+    second: FlagGreenWhite_31
+  - first:
+      213: -1344854276613965801
+    second: FlagGreenWhite_32
+  - first:
+      213: -8760397755001334766
+    second: FlagGreenWhite_33
+  - first:
+      213: 8372469035065781865
+    second: FlagGreenWhite_34
+  - first:
+      213: -3148551695616475445
+    second: FlagGreenWhite_35
+  - first:
+      213: 939657463292605705
+    second: FlagGreenWhite_36
+  - first:
+      213: -5847967525177670999
+    second: FlagGreenWhite_37
+  - first:
+      213: -2229692337886793497
+    second: FlagGreenWhite_38
+  - first:
+      213: -9060100010432303084
+    second: FlagGreenWhite_39
+  - first:
+      213: -4593793151055893122
+    second: FlagGreenWhite_40
+  - first:
+      213: -2450191977722517546
+    second: FlagGreenWhite_41
+  - first:
+      213: -7081445894655511193
+    second: FlagGreenWhite_42
+  - first:
+      213: 2987967920240098048
+    second: FlagGreenWhite_43
+  - first:
+      213: 2071793494108700554
+    second: FlagGreenWhite_44
+  - first:
+      213: -4946675661027796232
+    second: FlagGreenWhite_45
+  - first:
+      213: 1550212042463555960
+    second: FlagGreenWhite_46
+  - first:
+      213: -6977489070662361212
+    second: FlagGreenWhite_47
+  - first:
+      213: 5732803586487768843
+    second: FlagGreenWhite_48
+  - first:
+      213: 9011431205100120832
+    second: FlagGreenWhite_49
+  - first:
+      213: -5821316051863322948
+    second: FlagGreenWhite_50
+  - first:
+      213: -1695259562492982997
+    second: FlagGreenWhite_51
+  - first:
+      213: 7070305521991045948
+    second: FlagGreenWhite_52
+  - first:
+      213: 1430425724259342197
+    second: FlagGreenWhite_53
+  - first:
+      213: 6171619989887959526
+    second: FlagGreenWhite_54
+  - first:
+      213: -7753284888652839623
+    second: FlagGreenWhite_55
+  - first:
+      213: 7884177343962425537
+    second: FlagGreenWhite_56
+  - first:
+      213: 1323970500869618462
+    second: FlagGreenWhite_57
+  - first:
+      213: 4671233204061891221
+    second: FlagGreenWhite_58
+  - first:
+      213: -4898806539992119938
+    second: FlagGreenWhite_59
+  - first:
+      213: 2001316175136165807
+    second: FlagGreenWhite_60
+  - first:
+      213: -9098545516909755620
+    second: FlagGreenWhite_61
+  - first:
+      213: 259574632531652793
+    second: FlagGreenWhite_62
+  - first:
+      213: 674847644331753467
+    second: FlagGreenWhite_63
+  - first:
+      213: 2181541951043679046
+    second: FlagGreenWhite_64
+  - first:
+      213: -3835719608208641694
+    second: FlagGreenWhite_65
+  - first:
+      213: 9078297930679088286
+    second: FlagGreenWhite_66
+  - first:
+      213: 1348100433735446507
+    second: FlagGreenWhite_67
+  - first:
+      213: -7777596509582821619
+    second: FlagGreenWhite_68
+  - first:
+      213: 8797169730598273885
+    second: FlagGreenWhite_69
+  - first:
+      213: -6965644550269084729
+    second: FlagGreenWhite_70
+  - first:
+      213: 1089653285194720716
+    second: FlagGreenWhite_71
+  - first:
+      213: -8830134610577694893
+    second: FlagGreenWhite_72
+  - first:
+      213: 4825060313856312363
+    second: FlagGreenWhite_73
+  - first:
+      213: -2764537905003678546
+    second: FlagGreenWhite_74
+  - first:
+      213: 5485075488769528548
+    second: FlagGreenWhite_75
+  - first:
+      213: 5693132655081490141
+    second: FlagGreenWhite_76
+  - first:
+      213: -5580985129043772340
+    second: FlagGreenWhite_77
+  - first:
+      213: -7607539278523738519
+    second: FlagGreenWhite_78
+  - first:
+      213: -2219956477363440053
+    second: FlagGreenWhite_79
+  - first:
+      213: -5190992382435424029
+    second: FlagGreenWhite_80
+  - first:
+      213: -8600161848508275740
+    second: FlagGreenWhite_81
+  - first:
+      213: -7717499762014074555
+    second: FlagGreenWhite_82
+  - first:
+      213: -4404698173593720538
+    second: FlagGreenWhite_83
+  - first:
+      213: -2760966153024977037
+    second: FlagGreenWhite_84
+  - first:
+      213: -3070821608419890891
+    second: FlagGreenWhite_85
+  - first:
+      213: 3895535699263744390
+    second: FlagGreenWhite_86
+  - first:
+      213: -8480651968371595714
+    second: FlagGreenWhite_87
+  - first:
+      213: -8080271232639954450
+    second: FlagGreenWhite_88
+  - first:
+      213: 5634796159422106591
+    second: FlagGreenWhite_89
+  - first:
+      213: -4404440161353313835
+    second: FlagGreenWhite_90
+  - first:
+      213: -8046101485104267821
+    second: FlagGreenWhite_91
+  - first:
+      213: 1041928323474536362
+    second: FlagGreenWhite_92
+  - first:
+      213: -973983378662449663
+    second: FlagGreenWhite_93
+  - first:
+      213: 5816359414903081489
+    second: FlagGreenWhite_94
+  - first:
+      213: -2775668084456126104
+    second: FlagGreenWhite_95
+  - first:
+      213: 7376004803000642624
+    second: FlagGreenWhite_96
+  - first:
+      213: -5339118044190701229
+    second: FlagGreenWhite_97
+  - first:
+      213: -3202041375687322069
+    second: FlagGreenWhite_98
+  - first:
+      213: 6188164478326283081
+    second: FlagGreenWhite_99
+  - first:
+      213: -6629584198323482218
+    second: FlagGreenWhite_100
+  - first:
+      213: 4605210663390970449
+    second: FlagGreenWhite_101
+  - first:
+      213: 7752890265926677148
+    second: FlagGreenWhite_102
+  - first:
+      213: -1384768258442089301
+    second: FlagGreenWhite_103
+  - first:
+      213: -6728735643651066968
+    second: FlagGreenWhite_104
+  - first:
+      213: -920124405978673145
+    second: FlagGreenWhite_105
+  - first:
+      213: -4866200524189733331
+    second: FlagGreenWhite_106
+  - first:
+      213: -8281766189076818733
+    second: FlagGreenWhite_107
+  - first:
+      213: -6117244933792994071
+    second: FlagGreenWhite_108
+  - first:
+      213: 4680972002565855982
+    second: FlagGreenWhite_109
+  - first:
+      213: 3298502206235800854
+    second: FlagGreenWhite_110
+  - first:
+      213: 1374226382522808324
+    second: FlagGreenWhite_111
+  - first:
+      213: 1591268348371390106
+    second: FlagGreenWhite_112
+  - first:
+      213: 8501534672045223015
+    second: FlagGreenWhite_113
+  - first:
+      213: 8601971388454405380
+    second: FlagGreenWhite_114
+  - first:
+      213: -3727624505437915956
+    second: FlagGreenWhite_115
+  - first:
+      213: -3236461693419345486
+    second: FlagGreenWhite_116
+  - first:
+      213: 1680483353653433053
+    second: FlagGreenWhite_117
+  - first:
+      213: -4720509735307368374
+    second: FlagGreenWhite_118
+  - first:
+      213: -4803981589581300891
+    second: FlagGreenWhite_119
+  - first:
+      213: 5056183653642358286
+    second: FlagGreenWhite_120
+  - first:
+      213: -3411929319303015389
+    second: FlagGreenWhite_121
+  - first:
+      213: 6344549623280554341
+    second: FlagGreenWhite_122
+  - first:
+      213: -4591764812248272938
+    second: FlagGreenWhite_123
+  - first:
+      213: 6068656962209322087
+    second: FlagGreenWhite_124
+  - first:
+      213: -3667141530732008676
+    second: FlagGreenWhite_125
+  - first:
+      213: 7284984093043743345
+    second: FlagGreenWhite_126
+  - first:
+      213: 3220498681708901578
+    second: FlagGreenWhite_127
+  - first:
+      213: 566291646709574627
+    second: FlagGreenWhite_128
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FlagGreenWhite_0
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 39
+        width: 1153
+        height: 1004
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62d86cc6d54e4bc60800000000000000
+      internalID: 7833136741812178214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 1068
+        width: 51
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51c57df7a84fcebd0800000000000000
+      internalID: -2599434009212134379
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_2
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 972
+        width: 86
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bebc380c1962cc4f0800000000000000
+      internalID: -807227825764185109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_3
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 1068
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 087f0cbc430311160800000000000000
+      internalID: 6994424699597944704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_4
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 1206
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a238025206fd9dd0800000000000000
+      internalID: -2477553730157268312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_5
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 1058
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5869a4ca7d592e50800000000000000
+      internalID: 6785057095477192794
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_6
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 1044
+        width: 16
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28fc7d79caf824470800000000000000
+      internalID: 8377416228307193730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_7
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 1044
+        width: 34
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0687ca0a44f2b7f90800000000000000
+      internalID: -6954913227743659936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_8
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 1108
+        width: 21
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80cdeaf3d3cac15b0800000000000000
+      internalID: -5396248874435290104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_9
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 1036
+        width: 31
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e5eff967014f3120800000000000000
+      internalID: 2395705026883347943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_10
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 1058
+        width: 15
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8d1805ef2f930aa0800000000000000
+      internalID: -6195933634276876917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_11
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 1012
+        width: 19
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 224f21dcada7339c0800000000000000
+      internalID: -3948677368111762398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_12
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 1111
+        width: 35
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef47ed6d2c5d09d10800000000000000
+      internalID: 2130437656551519486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_13
+      rect:
+        serializedVersion: 2
+        x: 193
+        y: 1042
+        width: 77
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b4bff980d9a0d010800000000000000
+      internalID: 1211655012896191667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_14
+      rect:
+        serializedVersion: 2
+        x: 199
+        y: 1098
+        width: 13
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5881264f23d716dc0800000000000000
+      internalID: -3647496565391484795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_15
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 1156
+        width: 27
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dae6e28b80a8d7c00800000000000000
+      internalID: 900027270598389421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_16
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 1100
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92ce4111fca91cfd0800000000000000
+      internalID: -2323405718610973655
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_17
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 1074
+        width: 69
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 674cfc3c038cdc420800000000000000
+      internalID: 2651995867360248950
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_18
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 1146
+        width: 11
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32d0fb04ad1aa1bd0800000000000000
+      internalID: -2658634671247651549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_19
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 1050
+        width: 34
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f386bf904c9a815f0800000000000000
+      internalID: -785691475529996225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_20
+      rect:
+        serializedVersion: 2
+        x: 301
+        y: 1162
+        width: 22
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48d8f1e21852c7990800000000000000
+      internalID: -7386988052039627388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_21
+      rect:
+        serializedVersion: 2
+        x: 313
+        y: 1104
+        width: 28
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 827be87915b55ba90800000000000000
+      internalID: -7298827215090829528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_22
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 1140
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22838ad469a9c5760800000000000000
+      internalID: 7447997854102599714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_23
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 1124
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5af3fbfcb43e166a0800000000000000
+      internalID: -6457630475925110875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_24
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 1173
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2314263d0f709bd30800000000000000
+      internalID: 4447594837925052722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_25
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 1160
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f6b7df029b6662a0800000000000000
+      internalID: -6744585116865546512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_26
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 1152
+        width: 35
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2221dcc754785b920800000000000000
+      internalID: 3005457058855981602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_27
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 1085
+        width: 59
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 878322d73296c3270800000000000000
+      internalID: 8231569820070590584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_28
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 1193
+        width: 15
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cf24a9ee693610e0800000000000000
+      internalID: -2299587411197022266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_29
+      rect:
+        serializedVersion: 2
+        x: 384
+        y: 1064
+        width: 41
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dfb57fe5eeee3e530800000000000000
+      internalID: 3883210011286395901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_30
+      rect:
+        serializedVersion: 2
+        x: 396
+        y: 1100
+        width: 31
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4a7caf54cf28fb10800000000000000
+      internalID: 2015413353713531469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_31
+      rect:
+        serializedVersion: 2
+        x: 406
+        y: 1146
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f6128badb5e26f90800000000000000
+      internalID: -6961749471172356360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_32
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 1058
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71872c7292e165de0800000000000000
+      internalID: -1344854276613965801
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_33
+      rect:
+        serializedVersion: 2
+        x: 424
+        y: 1038
+        width: 140
+        height: 197
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 214140a08a0dc6680800000000000000
+      internalID: -8760397755001334766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_34
+      rect:
+        serializedVersion: 2
+        x: 450
+        y: 1086
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96ead086a3cf03470800000000000000
+      internalID: 8372469035065781865
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_35
+      rect:
+        serializedVersion: 2
+        x: 454
+        y: 1126
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bce73d12ae81e44d0800000000000000
+      internalID: -3148551695616475445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_36
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 1027
+        width: 13
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 905b91efb755a0d00800000000000000
+      internalID: 939657463292605705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_37
+      rect:
+        serializedVersion: 2
+        x: 460
+        y: 1087
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a2c3cb0588d7dea0800000000000000
+      internalID: -5847967525177670999
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_38
+      rect:
+        serializedVersion: 2
+        x: 471
+        y: 1034
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e0f8d1d1aa8e01e0800000000000000
+      internalID: -2229692337886793497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_39
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 1040
+        width: 80
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4107ba00b0f044280800000000000000
+      internalID: -9060100010432303084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_40
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1124
+        width: 8
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7de0b3d7719f30c0800000000000000
+      internalID: -4593793151055893122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_41
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1010
+        width: 40
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d76650c06b2ffdd0800000000000000
+      internalID: -2450191977722517546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_42
+      rect:
+        serializedVersion: 2
+        x: 571
+        y: 1054
+        width: 35
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 765f8e85a76a9bd90800000000000000
+      internalID: -7081445894655511193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_43
+      rect:
+        serializedVersion: 2
+        x: 577
+        y: 1106
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00b7c261ef4677920800000000000000
+      internalID: 2987967920240098048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_44
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 1034
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8f7050c43d70cc10800000000000000
+      internalID: 2071793494108700554
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_45
+      rect:
+        serializedVersion: 2
+        x: 607
+        y: 1040
+        width: 202
+        height: 170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fa1e55e1b0e95bb0800000000000000
+      internalID: -4946675661027796232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_46
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 1028
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 871b295a3a5738510800000000000000
+      internalID: 1550212042463555960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_47
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 1031
+        width: 27
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48fdff698aafa2f90800000000000000
+      internalID: -6977489070662361212
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_48
+      rect:
+        serializedVersion: 2
+        x: 681
+        y: 1039
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0750bbfc720f8f40800000000000000
+      internalID: 5732803586487768843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_49
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 961
+        width: 82
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00becd9bfe80f0d70800000000000000
+      internalID: 9011431205100120832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_50
+      rect:
+        serializedVersion: 2
+        x: 733
+        y: 1024
+        width: 38
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbe386bb4e7863fa0800000000000000
+      internalID: -5821316051863322948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_51
+      rect:
+        serializedVersion: 2
+        x: 780
+        y: 1040
+        width: 33
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b298587e86a3978e0800000000000000
+      internalID: -1695259562492982997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_52
+      rect:
+        serializedVersion: 2
+        x: 828
+        y: 1045
+        width: 49
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3352c38965ce1260800000000000000
+      internalID: 7070305521991045948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_53
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 1083
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5771f041e94e9d310800000000000000
+      internalID: 1430425724259342197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_54
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 1044
+        width: 50
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e1c8f1aeaff5a550800000000000000
+      internalID: 6171619989887959526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_55
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 1018
+        width: 36
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9358171f87cc66490800000000000000
+      internalID: -7753284888652839623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_56
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 1036
+        width: 102
+        height: 87
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c8201da5893a6d60800000000000000
+      internalID: 7884177343962425537
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_57
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 1130
+        width: 18
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1bfd65e720bf5210800000000000000
+      internalID: 1323970500869618462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_58
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 692
+        width: 246
+        height: 382
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59a6e1f89dd83d040800000000000000
+      internalID: 4671233204061891221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_59
+      rect:
+        serializedVersion: 2
+        x: 1067
+        y: 1116
+        width: 88
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e75c8682861f30cb0800000000000000
+      internalID: -4898806539992119938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_60
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 1026
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: faf0c36357a16cb10800000000000000
+      internalID: 2001316175136165807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_61
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 1002
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c130fdbfe097bb180800000000000000
+      internalID: -9098545516909755620
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_62
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 950
+        width: 60
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b070c4c0c13a9300800000000000000
+      internalID: 259574632531652793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_63
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 992
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bff37e56b5a8d5900800000000000000
+      internalID: 674847644331753467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_64
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 953
+        width: 9
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 643329e98d4664e10800000000000000
+      internalID: 2181541951043679046
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_65
+      rect:
+        serializedVersion: 2
+        x: 205
+        y: 955
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26139beb659c4cac0800000000000000
+      internalID: -3835719608208641694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_66
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 787
+        width: 92
+        height: 147
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e947a4b7ed79cfd70800000000000000
+      internalID: 9078297930679088286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_67
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 923
+        width: 37
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: befe952b33a65b210800000000000000
+      internalID: 1348100433735446507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_68
+      rect:
+        serializedVersion: 2
+        x: 120
+        y: 777
+        width: 90
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d077ff79e2d601490800000000000000
+      internalID: -7777596509582821619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_69
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 779
+        width: 29
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d530125b243d51a70800000000000000
+      internalID: 8797169730598273885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_70
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 811
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cb5395ef2f055f90800000000000000
+      internalID: -6965644550269084729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_71
+      rect:
+        serializedVersion: 2
+        x: 1045
+        y: 757
+        width: 9
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc56e50c3e93f1f00800000000000000
+      internalID: 1089653285194720716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_72
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 765
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35f52a11b5f057580800000000000000
+      internalID: -8830134610577694893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_73
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 787
+        width: 32
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b248d3b8ace06f240800000000000000
+      internalID: 4825060313856312363
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_74
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 773
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea4372c2c6362a9d0800000000000000
+      internalID: -2764537905003678546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_75
+      rect:
+        serializedVersion: 2
+        x: 1200
+        y: 779
+        width: 54
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e25f4a8817ee1c40800000000000000
+      internalID: 5485075488769528548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_76
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 634
+        width: 76
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd60f4d7cf1120f40800000000000000
+      internalID: 5693132655081490141
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_77
+      rect:
+        serializedVersion: 2
+        x: 1065
+        y: 757
+        width: 13
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4cbb9e289b5c82b0800000000000000
+      internalID: -5580985129043772340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_78
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 763
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 966d2c825579c6690800000000000000
+      internalID: -7607539278523738519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_79
+      rect:
+        serializedVersion: 2
+        x: 1151
+        y: 755
+        width: 18
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b46bced78512131e0800000000000000
+      internalID: -2219956477363440053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_80
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 714
+        width: 32
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e88d256ee3e5f7b0800000000000000
+      internalID: -5190992382435424029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_81
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 730
+        width: 44
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e32cc84d5616a880800000000000000
+      internalID: -8600161848508275740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_82
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 712
+        width: 25
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5494df20bdee5e490800000000000000
+      internalID: -7717499762014074555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_83
+      rect:
+        serializedVersion: 2
+        x: 1117
+        y: 586
+        width: 92
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6296224295e5fd2c0800000000000000
+      internalID: -4404698173593720538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_84
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 688
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 377c11c79e31fa9d0800000000000000
+      internalID: -2760966153024977037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_85
+      rect:
+        serializedVersion: 2
+        x: 1047
+        y: 481
+        width: 69
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 539e98d54004265d0800000000000000
+      internalID: -3070821608419890891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_86
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 660
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 689e77c3419bf0630800000000000000
+      internalID: 3895535699263744390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_87
+      rect:
+        serializedVersion: 2
+        x: 1214
+        y: 664
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e366e7997fbae4a80800000000000000
+      internalID: -8480651968371595714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_88
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 618
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee110b1002c1ddf80800000000000000
+      internalID: -8080271232639954450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_89
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 594
+        width: 36
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdb0718a041d23e40800000000000000
+      internalID: 5634796159422106591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_90
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 586
+        width: 11
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d1521c420940e2c0800000000000000
+      internalID: -4404440161353313835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_91
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 576
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ddfd915451865090800000000000000
+      internalID: -8046101485104267821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_92
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 582
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa73e123a4ca57e00800000000000000
+      internalID: 1041928323474536362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_93
+      rect:
+        serializedVersion: 2
+        x: 1184
+        y: 569
+        width: 21
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10e90b90747bb72f0800000000000000
+      internalID: -973983378662449663
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_94
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 495
+        width: 31
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11a0c4b421cd7b050800000000000000
+      internalID: 5816359414903081489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_95
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 497
+        width: 79
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8698a935598da79d0800000000000000
+      internalID: -2775668084456126104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_96
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 546
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04cad60e945dc5660800000000000000
+      internalID: 7376004803000642624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_97
+      rect:
+        serializedVersion: 2
+        x: 1115
+        y: 519
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 359822a3d64a7e5b0800000000000000
+      internalID: -5339118044190701229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_98
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 527
+        width: 28
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b26dd0e75501093d0800000000000000
+      internalID: -3202041375687322069
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_99
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 515
+        width: 24
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94b14568ec6c0e550800000000000000
+      internalID: 6188164478326283081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_100
+      rect:
+        serializedVersion: 2
+        x: 1161
+        y: 481
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 691d262fb4cfef3a0800000000000000
+      internalID: -6629584198323482218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_101
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 512
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 152824be2bef8ef30800000000000000
+      internalID: 4605210663390970449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_102
+      rect:
+        serializedVersion: 2
+        x: 1099
+        y: 487
+        width: 27
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c92b42bce9cc79b60800000000000000
+      internalID: 7752890265926677148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_103
+      rect:
+        serializedVersion: 2
+        x: 1121
+        y: 495
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baca2531b9058cce0800000000000000
+      internalID: -1384768258442089301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_104
+      rect:
+        serializedVersion: 2
+        x: 1123
+        y: 491
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a33bac159abe92a0800000000000000
+      internalID: -6728735643651066968
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_105
+      rect:
+        serializedVersion: 2
+        x: 1085
+        y: 441
+        width: 33
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70059705abf0b33f0800000000000000
+      internalID: -920124405978673145
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_106
+      rect:
+        serializedVersion: 2
+        x: 1125
+        y: 481
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2ee9ddc768c77cb0800000000000000
+      internalID: -4866200524189733331
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_107
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 455
+        width: 26
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d45c3b9781411d80800000000000000
+      internalID: -8281766189076818733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_108
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 316
+        width: 89
+        height: 152
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ece53da42e2b1ba0800000000000000
+      internalID: -6117244933792994071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_109
+      rect:
+        serializedVersion: 2
+        x: 1113
+        y: 417
+        width: 37
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eea9c784c3726f040800000000000000
+      internalID: 4680972002565855982
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_110
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 393
+        width: 46
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 615f685c742a6cd20800000000000000
+      internalID: 3298502206235800854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_111
+      rect:
+        serializedVersion: 2
+        x: 1145
+        y: 444
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 408fd3b2d9b321310800000000000000
+      internalID: 1374226382522808324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_112
+      rect:
+        serializedVersion: 2
+        x: 1097
+        y: 383
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9ecff6c122551610800000000000000
+      internalID: 1591268348371390106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_113
+      rect:
+        serializedVersion: 2
+        x: 1109
+        y: 390
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76c2cecbdb48bf570800000000000000
+      internalID: 8501534672045223015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_114
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 361
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40506e01767506770800000000000000
+      internalID: 8601971388454405380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_115
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 264
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc4f4591341d44cc0800000000000000
+      internalID: -3727624505437915956
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_116
+      rect:
+        serializedVersion: 2
+        x: 673
+        y: 198
+        width: 82
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b9a492cc37c513d0800000000000000
+      internalID: -3236461693419345486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_117
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 212
+        width: 23
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd25871e4b6425710800000000000000
+      internalID: 1680483353653433053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_118
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 208
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a482b34f7616d7eb0800000000000000
+      internalID: -4720509735307368374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_119
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 216
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56b7d756234d45db0800000000000000
+      internalID: -4803981589581300891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_120
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 216
+        width: 28
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0e4d728e3c2b2640800000000000000
+      internalID: 5056183653642358286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_121
+      rect:
+        serializedVersion: 2
+        x: 808
+        y: 190
+        width: 37
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 324143c7c5466a0d0800000000000000
+      internalID: -3411929319303015389
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_122
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 208
+        width: 29
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 561d97b744e5c0850800000000000000
+      internalID: 6344549623280554341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_123
+      rect:
+        serializedVersion: 2
+        x: 770
+        y: 192
+        width: 33
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dfadc14b36c640c0800000000000000
+      internalID: -4591764812248272938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_124
+      rect:
+        serializedVersion: 2
+        x: 410
+        y: 148
+        width: 23
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7641030aa53383450800000000000000
+      internalID: 6068656962209322087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_125
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 136
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c1be2a70532bb1dc0800000000000000
+      internalID: -3667141530732008676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_126
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 114
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17a5e346f66791560800000000000000
+      internalID: 7284984093043743345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_127
+      rect:
+        serializedVersion: 2
+        x: 420
+        y: 91
+        width: 11
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac47fd2fc7281bc20800000000000000
+      internalID: 3220498681708901578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagGreenWhite_128
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 80
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eb2569904fdbd700800000000000000
+      internalID: 566291646709574627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      FlagGreenWhite_0: 7833136741812178214
+      FlagGreenWhite_1: -2599434009212134379
+      FlagGreenWhite_10: -6195933634276876917
+      FlagGreenWhite_100: -6629584198323482218
+      FlagGreenWhite_101: 4605210663390970449
+      FlagGreenWhite_102: 7752890265926677148
+      FlagGreenWhite_103: -1384768258442089301
+      FlagGreenWhite_104: -6728735643651066968
+      FlagGreenWhite_105: -920124405978673145
+      FlagGreenWhite_106: -4866200524189733331
+      FlagGreenWhite_107: -8281766189076818733
+      FlagGreenWhite_108: -6117244933792994071
+      FlagGreenWhite_109: 4680972002565855982
+      FlagGreenWhite_11: -3948677368111762398
+      FlagGreenWhite_110: 3298502206235800854
+      FlagGreenWhite_111: 1374226382522808324
+      FlagGreenWhite_112: 1591268348371390106
+      FlagGreenWhite_113: 8501534672045223015
+      FlagGreenWhite_114: 8601971388454405380
+      FlagGreenWhite_115: -3727624505437915956
+      FlagGreenWhite_116: -3236461693419345486
+      FlagGreenWhite_117: 1680483353653433053
+      FlagGreenWhite_118: -4720509735307368374
+      FlagGreenWhite_119: -4803981589581300891
+      FlagGreenWhite_12: 2130437656551519486
+      FlagGreenWhite_120: 5056183653642358286
+      FlagGreenWhite_121: -3411929319303015389
+      FlagGreenWhite_122: 6344549623280554341
+      FlagGreenWhite_123: -4591764812248272938
+      FlagGreenWhite_124: 6068656962209322087
+      FlagGreenWhite_125: -3667141530732008676
+      FlagGreenWhite_126: 7284984093043743345
+      FlagGreenWhite_127: 3220498681708901578
+      FlagGreenWhite_128: 566291646709574627
+      FlagGreenWhite_13: 1211655012896191667
+      FlagGreenWhite_14: -3647496565391484795
+      FlagGreenWhite_15: 900027270598389421
+      FlagGreenWhite_16: -2323405718610973655
+      FlagGreenWhite_17: 2651995867360248950
+      FlagGreenWhite_18: -2658634671247651549
+      FlagGreenWhite_19: -785691475529996225
+      FlagGreenWhite_2: -807227825764185109
+      FlagGreenWhite_20: -7386988052039627388
+      FlagGreenWhite_21: -7298827215090829528
+      FlagGreenWhite_22: 7447997854102599714
+      FlagGreenWhite_23: -6457630475925110875
+      FlagGreenWhite_24: 4447594837925052722
+      FlagGreenWhite_25: -6744585116865546512
+      FlagGreenWhite_26: 3005457058855981602
+      FlagGreenWhite_27: 8231569820070590584
+      FlagGreenWhite_28: -2299587411197022266
+      FlagGreenWhite_29: 3883210011286395901
+      FlagGreenWhite_3: 6994424699597944704
+      FlagGreenWhite_30: 2015413353713531469
+      FlagGreenWhite_31: -6961749471172356360
+      FlagGreenWhite_32: -1344854276613965801
+      FlagGreenWhite_33: -8760397755001334766
+      FlagGreenWhite_34: 8372469035065781865
+      FlagGreenWhite_35: -3148551695616475445
+      FlagGreenWhite_36: 939657463292605705
+      FlagGreenWhite_37: -5847967525177670999
+      FlagGreenWhite_38: -2229692337886793497
+      FlagGreenWhite_39: -9060100010432303084
+      FlagGreenWhite_4: -2477553730157268312
+      FlagGreenWhite_40: -4593793151055893122
+      FlagGreenWhite_41: -2450191977722517546
+      FlagGreenWhite_42: -7081445894655511193
+      FlagGreenWhite_43: 2987967920240098048
+      FlagGreenWhite_44: 2071793494108700554
+      FlagGreenWhite_45: -4946675661027796232
+      FlagGreenWhite_46: 1550212042463555960
+      FlagGreenWhite_47: -6977489070662361212
+      FlagGreenWhite_48: 5732803586487768843
+      FlagGreenWhite_49: 9011431205100120832
+      FlagGreenWhite_5: 6785057095477192794
+      FlagGreenWhite_50: -5821316051863322948
+      FlagGreenWhite_51: -1695259562492982997
+      FlagGreenWhite_52: 7070305521991045948
+      FlagGreenWhite_53: 1430425724259342197
+      FlagGreenWhite_54: 6171619989887959526
+      FlagGreenWhite_55: -7753284888652839623
+      FlagGreenWhite_56: 7884177343962425537
+      FlagGreenWhite_57: 1323970500869618462
+      FlagGreenWhite_58: 4671233204061891221
+      FlagGreenWhite_59: -4898806539992119938
+      FlagGreenWhite_6: 8377416228307193730
+      FlagGreenWhite_60: 2001316175136165807
+      FlagGreenWhite_61: -9098545516909755620
+      FlagGreenWhite_62: 259574632531652793
+      FlagGreenWhite_63: 674847644331753467
+      FlagGreenWhite_64: 2181541951043679046
+      FlagGreenWhite_65: -3835719608208641694
+      FlagGreenWhite_66: 9078297930679088286
+      FlagGreenWhite_67: 1348100433735446507
+      FlagGreenWhite_68: -7777596509582821619
+      FlagGreenWhite_69: 8797169730598273885
+      FlagGreenWhite_7: -6954913227743659936
+      FlagGreenWhite_70: -6965644550269084729
+      FlagGreenWhite_71: 1089653285194720716
+      FlagGreenWhite_72: -8830134610577694893
+      FlagGreenWhite_73: 4825060313856312363
+      FlagGreenWhite_74: -2764537905003678546
+      FlagGreenWhite_75: 5485075488769528548
+      FlagGreenWhite_76: 5693132655081490141
+      FlagGreenWhite_77: -5580985129043772340
+      FlagGreenWhite_78: -7607539278523738519
+      FlagGreenWhite_79: -2219956477363440053
+      FlagGreenWhite_8: -5396248874435290104
+      FlagGreenWhite_80: -5190992382435424029
+      FlagGreenWhite_81: -8600161848508275740
+      FlagGreenWhite_82: -7717499762014074555
+      FlagGreenWhite_83: -4404698173593720538
+      FlagGreenWhite_84: -2760966153024977037
+      FlagGreenWhite_85: -3070821608419890891
+      FlagGreenWhite_86: 3895535699263744390
+      FlagGreenWhite_87: -8480651968371595714
+      FlagGreenWhite_88: -8080271232639954450
+      FlagGreenWhite_89: 5634796159422106591
+      FlagGreenWhite_9: 2395705026883347943
+      FlagGreenWhite_90: -4404440161353313835
+      FlagGreenWhite_91: -8046101485104267821
+      FlagGreenWhite_92: 1041928323474536362
+      FlagGreenWhite_93: -973983378662449663
+      FlagGreenWhite_94: 5816359414903081489
+      FlagGreenWhite_95: -2775668084456126104
+      FlagGreenWhite_96: 7376004803000642624
+      FlagGreenWhite_97: -5339118044190701229
+      FlagGreenWhite_98: -3202041375687322069
+      FlagGreenWhite_99: 6188164478326283081
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

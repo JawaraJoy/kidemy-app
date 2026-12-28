@@ -1,0 +1,1354 @@
+fileFormatVersion: 2
+guid: 55e12889603f30042bfaa5f56255e6e1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8270493593740630908
+    second: Drum_0
+  - first:
+      213: 5441650658888117243
+    second: Drum_1
+  - first:
+      213: -8677663512929375718
+    second: Drum_2
+  - first:
+      213: -3957350013812378741
+    second: Drum_3
+  - first:
+      213: -1645655438491998589
+    second: Drum_4
+  - first:
+      213: 6351334441992372229
+    second: Drum_5
+  - first:
+      213: 8244675696336837144
+    second: Drum_6
+  - first:
+      213: 5687726361444249259
+    second: Drum_7
+  - first:
+      213: -3582122855979471040
+    second: Drum_8
+  - first:
+      213: -1507104732397071992
+    second: Drum_9
+  - first:
+      213: -1006970138843067613
+    second: Drum_10
+  - first:
+      213: -6476674660874969449
+    second: Drum_11
+  - first:
+      213: 4972166901630272855
+    second: Drum_12
+  - first:
+      213: -5715145264038205531
+    second: Drum_13
+  - first:
+      213: 4312089440524855824
+    second: Drum_14
+  - first:
+      213: -1117747890158991496
+    second: Drum_15
+  - first:
+      213: 2818242347493715406
+    second: Drum_16
+  - first:
+      213: -6560046258019002611
+    second: Drum_17
+  - first:
+      213: 144101935548960607
+    second: Drum_18
+  - first:
+      213: 1926144349732219111
+    second: Drum_19
+  - first:
+      213: -2378114290497180168
+    second: Drum_20
+  - first:
+      213: -9050761903902182383
+    second: Drum_21
+  - first:
+      213: 7835729405995297472
+    second: Drum_22
+  - first:
+      213: -3562946258923939329
+    second: Drum_23
+  - first:
+      213: 4217892280643534007
+    second: Drum_24
+  - first:
+      213: -5957626209210333944
+    second: Drum_25
+  - first:
+      213: 5925494310178242939
+    second: Drum_26
+  - first:
+      213: -82813036866121912
+    second: Drum_27
+  - first:
+      213: 7479463931479133834
+    second: Drum_28
+  - first:
+      213: 2945858445140571618
+    second: Drum_29
+  - first:
+      213: -8903424377725751305
+    second: Drum_30
+  - first:
+      213: -1703239076731653498
+    second: Drum_31
+  - first:
+      213: -3340199546072304661
+    second: Drum_32
+  - first:
+      213: -3163091423860681888
+    second: Drum_33
+  - first:
+      213: -1948867422768890806
+    second: Drum_34
+  - first:
+      213: -2635539681689651508
+    second: Drum_35
+  - first:
+      213: 3761630497553265818
+    second: Drum_36
+  - first:
+      213: 2494017954778518443
+    second: Drum_37
+  - first:
+      213: -6107858447869134670
+    second: Drum_38
+  - first:
+      213: -8694344943410281045
+    second: Drum_39
+  - first:
+      213: -2143835040756641588
+    second: Drum_40
+  - first:
+      213: -2894619226924409458
+    second: Drum_41
+  - first:
+      213: 6929406227893703059
+    second: Drum_42
+  - first:
+      213: 7545052199141396092
+    second: Drum_43
+  - first:
+      213: 4015674322806719429
+    second: Drum_44
+  - first:
+      213: -1400226525980670799
+    second: Drum_45
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Drum_0
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 17
+        width: 1180
+        height: 1215
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48422fb35ed493d80800000000000000
+      internalID: -8270493593740630908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drum_1
+      rect:
+        serializedVersion: 2
+        x: 882
+        y: 1145
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfbebc27170a48b40800000000000000
+      internalID: 5441650658888117243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drum_2
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 1147
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1ae97fd20fb29780800000000000000
+      internalID: -8677663512929375718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drum_3
+      rect:
+        serializedVersion: 2
+        x: 1107
+        y: 1092
+        width: 23
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8373de112ba419c0800000000000000
+      internalID: -3957350013812378741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drum_4
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 1088
+        width: 45
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 386aef509157929e0800000000000000
+      internalID: -1645655438491998589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drum_5
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 987
+        width: 164
+        height: 155
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 500c8a03609742850800000000000000
+      internalID: 6351334441992372229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drum_6
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 1112
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81a14781dd8fa6270800000000000000
+      internalID: 8244675696336837144
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drum_7
+      rect:
+        serializedVersion: 2
+        x: 1133
+        y: 1116
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bae6289adfcdeee40800000000000000
+      internalID: 5687726361444249259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drum_8
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 1122
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04f298bcd3eb94ec0800000000000000
+      internalID: -3582122855979471040
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drum_9
+      rect:
+        serializedVersion: 2
+        x: 1145
+        y: 1067
+        width: 88
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 881992a1b30b51be0800000000000000
+      internalID: -1507104732397071992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drum_10
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 1112
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32b45de6ef58602f0800000000000000
+      internalID: -1006970138843067613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drum_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1014
+        width: 104
+        height: 95
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79e16c8f5ba3e16a0800000000000000
+      internalID: -6476674660874969449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drum_12
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 1058
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75580af047fa00540800000000000000
+      internalID: 4972166901630272855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drum_13
+      rect:
+        serializedVersion: 2
+        x: 762
+        y: 1058
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a72f3999a9bfa0b0800000000000000
+      internalID: -5715145264038205531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drum_14
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 1088
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01a623eef7e97db30800000000000000
+      internalID: 4312089440524855824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drum_15
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 1084
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87781aa4736fc70f0800000000000000
+      internalID: -1117747890158991496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drum_16
+      rect:
+        serializedVersion: 2
+        x: 1069
+        y: 1087
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecd635dbb786c1720800000000000000
+      internalID: 2818242347493715406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drum_17
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 1048
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0795a85fa806f4a0800000000000000
+      internalID: -6560046258019002611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drum_18
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 903
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5f87d762f3fff100800000000000000
+      internalID: 144101935548960607
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drum_19
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 810
+        width: 18
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e82ae7b41a0bba10800000000000000
+      internalID: 1926144349732219111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drum_20
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 811
+        width: 38
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fda2af07ad3ffed0800000000000000
+      internalID: -2378114290497180168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drum_21
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 787
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 114b54b500c356280800000000000000
+      internalID: -9050761903902182383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drum_22
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 755
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0caae68116a1ebc60800000000000000
+      internalID: 7835729405995297472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drum_23
+      rect:
+        serializedVersion: 2
+        x: 1117
+        y: 771
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff9180b314fdd8ec0800000000000000
+      internalID: -3562946258923939329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drum_24
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 763
+        width: 18
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bcbe909ea6f88a30800000000000000
+      internalID: 4217892280643534007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drum_25
+      rect:
+        serializedVersion: 2
+        x: 1147
+        y: 744
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 805067f0782425da0800000000000000
+      internalID: -5957626209210333944
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drum_26
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 640
+        width: 72
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b71c5c43ea59b3250800000000000000
+      internalID: 5925494310178242939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drum_27
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 610
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84fc2d25bf9c9def0800000000000000
+      internalID: -82813036866121912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drum_28
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 570
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8e092a51d46cc760800000000000000
+      internalID: 7479463931479133834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drum_29
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 574
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e53035e5aac1e820800000000000000
+      internalID: 2945858445140571618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drum_30
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 513
+        width: 52
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ff6a1963bea07480800000000000000
+      internalID: -8903424377725751305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drum_31
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 218
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68278d77511ec58e0800000000000000
+      internalID: -1703239076731653498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drum_32
+      rect:
+        serializedVersion: 2
+        x: 1116
+        y: 192
+        width: 32
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be37071c53a35a1d0800000000000000
+      internalID: -3340199546072304661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drum_33
+      rect:
+        serializedVersion: 2
+        x: 1149
+        y: 218
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06313b8db117a14d0800000000000000
+      internalID: -3163091423860681888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drum_34
+      rect:
+        serializedVersion: 2
+        x: 1150
+        y: 212
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4c778f876b34f4e0800000000000000
+      internalID: -1948867422768890806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drum_35
+      rect:
+        serializedVersion: 2
+        x: 1095
+        y: 201
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc631798f9eac6bd0800000000000000
+      internalID: -2635539681689651508
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drum_36
+      rect:
+        serializedVersion: 2
+        x: 1104
+        y: 198
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9430fee10ff33430800000000000000
+      internalID: 3761630497553265818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drum_37
+      rect:
+        serializedVersion: 2
+        x: 1077
+        y: 182
+        width: 15
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba31502bd188c9220800000000000000
+      internalID: 2494017954778518443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drum_38
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 180
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b8346c3a178c3ba0800000000000000
+      internalID: -6107858447869134670
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drum_39
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 168
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba5015da65b775780800000000000000
+      internalID: -8694344943410281045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drum_40
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 152
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc05aa293619f32e0800000000000000
+      internalID: -2143835040756641588
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drum_41
+      rect:
+        serializedVersion: 2
+        x: 1143
+        y: 148
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8d9723462f34d7d0800000000000000
+      internalID: -2894619226924409458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drum_42
+      rect:
+        serializedVersion: 2
+        x: 1129
+        y: 140
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 391dbfd20423a2060800000000000000
+      internalID: 6929406227893703059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drum_43
+      rect:
+        serializedVersion: 2
+        x: 860
+        y: 113
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7e4a9deff865b860800000000000000
+      internalID: 7545052199141396092
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drum_44
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 73
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c34d88458a8ab730800000000000000
+      internalID: 4015674322806719429
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Drum_45
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 47
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b4c7d1b465619ce0800000000000000
+      internalID: -1400226525980670799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Drum_0: -8270493593740630908
+      Drum_1: 5441650658888117243
+      Drum_10: -1006970138843067613
+      Drum_11: -6476674660874969449
+      Drum_12: 4972166901630272855
+      Drum_13: -5715145264038205531
+      Drum_14: 4312089440524855824
+      Drum_15: -1117747890158991496
+      Drum_16: 2818242347493715406
+      Drum_17: -6560046258019002611
+      Drum_18: 144101935548960607
+      Drum_19: 1926144349732219111
+      Drum_2: -8677663512929375718
+      Drum_20: -2378114290497180168
+      Drum_21: -9050761903902182383
+      Drum_22: 7835729405995297472
+      Drum_23: -3562946258923939329
+      Drum_24: 4217892280643534007
+      Drum_25: -5957626209210333944
+      Drum_26: 5925494310178242939
+      Drum_27: -82813036866121912
+      Drum_28: 7479463931479133834
+      Drum_29: 2945858445140571618
+      Drum_3: -3957350013812378741
+      Drum_30: -8903424377725751305
+      Drum_31: -1703239076731653498
+      Drum_32: -3340199546072304661
+      Drum_33: -3163091423860681888
+      Drum_34: -1948867422768890806
+      Drum_35: -2635539681689651508
+      Drum_36: 3761630497553265818
+      Drum_37: 2494017954778518443
+      Drum_38: -6107858447869134670
+      Drum_39: -8694344943410281045
+      Drum_4: -1645655438491998589
+      Drum_40: -2143835040756641588
+      Drum_41: -2894619226924409458
+      Drum_42: 6929406227893703059
+      Drum_43: 7545052199141396092
+      Drum_44: 4015674322806719429
+      Drum_45: -1400226525980670799
+      Drum_5: 6351334441992372229
+      Drum_6: 8244675696336837144
+      Drum_7: 5687726361444249259
+      Drum_8: -3582122855979471040
+      Drum_9: -1507104732397071992
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

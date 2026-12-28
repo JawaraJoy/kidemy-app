@@ -1,0 +1,75 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4965145b4956fd94e8c23692194d6359, type: 3}
+  m_Name: SO_WeatherGraph_A_005
+  m_EditorClassIdentifier: Assembly-CSharp::EduGame.SO_QuestMultipleChoice
+  m_Id: WeatherGraph_A_005
+  m_Title: Weather Graph
+  m_Category: 0
+  m_Character: {fileID: 11400000, guid: 7300581e70cc4a4449ab43d226480236, type: 2}
+  m_ImagePrefab: {fileID: 0}
+  m_ConstraintCount: 0
+  m_MultipleQuestImages: []
+  m_Question:
+    m_Image: {fileID: 21300000, guid: 7a0d5229790edee49a38c17182afc476, type: 3}
+    m_Text: What is the total number of days?
+    m_FormatedText: {fileID: 0}
+    m_ImageColor: {r: 1, g: 1, b: 1, a: 1}
+    m_Color: {r: 1, g: 1, b: 1, a: 1}
+    m_UseTextColor: 0
+    m_TextColor: {r: 0.125, g: 0.231, b: 0.32, a: 1}
+    m_Audio: {fileID: 8300000, guid: 0eaa85cb571eae143b05f97c5c5a72c5, type: 3}
+  m_AutoSubmit: 0
+  m_Score: 10
+  m_TresholdTime: 20
+  m_RepeatSoundQuest: 1
+  m_SoundQuest: {fileID: 0}
+  m_HowManySoundConfig: {fileID: 0}
+  m_Choices:
+  - m_Image: {fileID: 0}
+    m_Text: 10
+    m_FormatedText: {fileID: 0}
+    m_ImageColor: {r: 1, g: 1, b: 1, a: 1}
+    m_Color: {r: 1, g: 1, b: 1, a: 1}
+    m_UseTextColor: 0
+    m_TextColor: {r: 0.125, g: 0.231, b: 0.32, a: 1}
+    m_Audio: {fileID: 8300000, guid: 02320c7d49c04e4489ea0bddb63f0cc8, type: 3}
+    m_IsAnswer: 0
+  - m_Image: {fileID: 0}
+    m_Text: 11
+    m_FormatedText: {fileID: 0}
+    m_ImageColor: {r: 1, g: 1, b: 1, a: 1}
+    m_Color: {r: 1, g: 1, b: 1, a: 1}
+    m_UseTextColor: 0
+    m_TextColor: {r: 0.125, g: 0.231, b: 0.32, a: 1}
+    m_Audio: {fileID: 8300000, guid: 2fb7f45acbca789448af4d6d6e350e64, type: 3}
+    m_IsAnswer: 0
+  - m_Image: {fileID: 0}
+    m_Text: 12
+    m_FormatedText: {fileID: 0}
+    m_ImageColor: {r: 1, g: 1, b: 1, a: 1}
+    m_Color: {r: 1, g: 1, b: 1, a: 1}
+    m_UseTextColor: 0
+    m_TextColor: {r: 0.125, g: 0.231, b: 0.32, a: 1}
+    m_Audio: {fileID: 8300000, guid: 4083feb63b333b2489f8b3e5039f44b4, type: 3}
+    m_IsAnswer: 1
+  - m_Image: {fileID: 0}
+    m_Text: 13
+    m_FormatedText: {fileID: 0}
+    m_ImageColor: {r: 1, g: 1, b: 1, a: 1}
+    m_Color: {r: 1, g: 1, b: 1, a: 1}
+    m_UseTextColor: 0
+    m_TextColor: {r: 0.125, g: 0.231, b: 0.32, a: 1}
+    m_Audio: {fileID: 8300000, guid: 05c15de7915b37341ba366948ad60f8e, type: 3}
+    m_IsAnswer: 0
+  m_Timer: 0
+  m_RandomizeChoice: 0

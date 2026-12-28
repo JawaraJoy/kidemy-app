@@ -9,10 +9,12 @@ namespace Rush.Kidemy
         [SerializeField] private GameObject m_DragHalo;
         [SerializeField] private AudioClip m_PickupSound;
         [SerializeField] private AudioClip m_HoverSound;
+        [SerializeField] private bool m_HighlightAvailableTargets;
 
         private Vector2 m_ItemSize;
         private int? m_DragPointer;
         private FloatOrSinkDropTarget m_HoveredTarget;
+        private FloatOrSinkDropTarget[] m_AvailableTargets;
 
         protected override void Awake()
         {
@@ -26,6 +28,12 @@ namespace Rush.Kidemy
                 return;
 
             m_DragPointer = eventData.pointerId;
+            if (m_HighlightAvailableTargets && m_Quest)
+            {
+                m_AvailableTargets = m_Quest.GetComponentsInChildren<FloatOrSinkDropTarget>();
+                foreach (var target in m_AvailableTargets)
+                    target.SetAvailable(true);
+            }
             base.OnBeginDrag(eventData);
             Rect.sizeDelta = m_ItemSize;
             m_DragHalo.SetActive(true);
@@ -74,6 +82,13 @@ namespace Rush.Kidemy
             m_DragPointer = null;
             m_DragHalo.SetActive(false);
             SetHoveredTarget(null);
+            if (m_AvailableTargets == null)
+                return;
+
+            foreach (var target in m_AvailableTargets)
+                if (target)
+                    target.SetAvailable(false);
+            m_AvailableTargets = null;
         }
 
         private void SetHoveredTarget(FloatOrSinkDropTarget target)

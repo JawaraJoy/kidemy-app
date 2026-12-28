@@ -1,0 +1,57 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4965145b4956fd94e8c23692194d6359, type: 3}
+  m_Name: SO_HighOrLowNotes_A_001
+  m_EditorClassIdentifier: Assembly-CSharp::EduGame.SO_QuestMultipleChoice
+  m_Id: HighOrLowNotes_A_001
+  m_Title: High or Low Notes
+  m_Category: 2
+  m_Character: {fileID: 11400000, guid: 835a5f97fe91ead4390fef37675e7290, type: 2}
+  m_ImagePrefab: {fileID: 0}
+  m_ConstraintCount: 0
+  m_MultipleQuestImages: []
+  m_Question:
+    m_Image: {fileID: 0}
+    m_Text: Is the sound high or low?
+    m_FormatedText: {fileID: 0}
+    m_ImageColor: {r: 1, g: 1, b: 1, a: 1}
+    m_Color: {r: 1, g: 1, b: 1, a: 1}
+    m_UseTextColor: 0
+    m_TextColor: {r: 1, g: 1, b: 1, a: 1}
+    m_Audio: {fileID: 8300000, guid: 1b2467a3f6213b245b7f7140a718920f, type: 3}
+  m_AutoSubmit: 0
+  m_Score: 10
+  m_TresholdTime: 0
+  m_RepeatSoundQuest: 1
+  m_SoundQuest: {fileID: 8300000, guid: 2da7885390c31cf488b4682baccdd17e, type: 3}
+  m_HowManySoundConfig: {fileID: 0}
+  m_Choices:
+  - m_Image: {fileID: 21300000, guid: d4a50905d592737a2be3ead18e423b17, type: 3}
+    m_Text: High
+    m_FormatedText: {fileID: 0}
+    m_ImageColor: {r: 1, g: 1, b: 1, a: 1}
+    m_Color: {r: 0.24705882, g: 0.7372549, b: 0.9490196, a: 1}
+    m_UseTextColor: 0
+    m_TextColor: {r: 1, g: 1, b: 1, a: 1}
+    m_Audio: {fileID: 8300000, guid: b419a4c9bde4a1348b8ca78b951340a9, type: 3}
+    m_IsAnswer: 1
+  - m_Image: {fileID: 21300000, guid: 157b41ca29baf0c498bad2e058fdb53d, type: 3}
+    m_Text: Low
+    m_FormatedText: {fileID: 0}
+    m_ImageColor: {r: 1, g: 1, b: 1, a: 1}
+    m_Color: {r: 0.972549, g: 0.5254902, b: 0.7254902, a: 1}
+    m_UseTextColor: 0
+    m_TextColor: {r: 1, g: 1, b: 1, a: 1}
+    m_Audio: {fileID: 8300000, guid: 1dfd2586364c1f34cafa77cfc8384259, type: 3}
+    m_IsAnswer: 0
+  m_Timer: 0
+  m_RandomizeChoice: 0

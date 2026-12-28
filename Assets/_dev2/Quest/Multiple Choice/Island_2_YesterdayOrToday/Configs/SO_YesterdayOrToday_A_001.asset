@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4965145b4956fd94e8c23692194d6359, type: 3}
+  m_Name: SO_YesterdayOrToday_A_001
+  m_EditorClassIdentifier: Assembly-CSharp::EduGame.SO_QuestMultipleChoice
+  m_Id: YesterdayOrToday_A_001
+  m_Title: Yesterday or Today
+  m_Category: 0
+  m_Character: {fileID: 11400000, guid: ae2730b94a2996342a8cf515aaf142f8, type: 2}
+  m_ImagePrefab: {fileID: 0}
+  m_ConstraintCount: 0
+  m_MultipleQuestImages: []
+  m_Question:
+    m_Image: {fileID: 21300000, guid: 500ce77971a812046b40152bdea3a09e, type: 3}
+    m_Text: Choose the correct word
+    m_FormatedText: {fileID: 0}
+    m_ImageColor: {r: 1, g: 1, b: 1, a: 1}
+    m_Color: {r: 1, g: 1, b: 1, a: 1}
+    m_UseTextColor: 0
+    m_TextColor: {r: 0.125, g: 0.231, b: 0.32, a: 1}
+    m_Audio: {fileID: 8300000, guid: 69820ac8d905fb04d873abcfde29fd53, type: 3}
+  m_AutoSubmit: 0
+  m_Score: 10
+  m_TresholdTime: 20
+  m_RepeatSoundQuest: 1
+  m_SoundQuest: {fileID: 0}
+  m_HowManySoundConfig: {fileID: 0}
+  m_Choices:
+  - m_Image: {fileID: 0}
+    m_Text: play
+    m_FormatedText: {fileID: 0}
+    m_ImageColor: {r: 1, g: 1, b: 1, a: 1}
+    m_Color: {r: 1, g: 1, b: 1, a: 1}
+    m_UseTextColor: 0
+    m_TextColor: {r: 0.125, g: 0.231, b: 0.32, a: 1}
+    m_Audio: {fileID: 8300000, guid: c6baf0c6ef9585e4f8603db1d5c4828c, type: 3}
+    m_IsAnswer: 0
+  - m_Image: {fileID: 0}
+    m_Text: playing
+    m_FormatedText: {fileID: 0}
+    m_ImageColor: {r: 1, g: 1, b: 1, a: 1}
+    m_Color: {r: 1, g: 1, b: 1, a: 1}
+    m_UseTextColor: 0
+    m_TextColor: {r: 0.125, g: 0.231, b: 0.32, a: 1}
+    m_Audio: {fileID: 8300000, guid: 4012528d9c564224cb164ff66bf545cd, type: 3}
+    m_IsAnswer: 0
+  - m_Image: {fileID: 0}
+    m_Text: played
+    m_FormatedText: {fileID: 0}
+    m_ImageColor: {r: 1, g: 1, b: 1, a: 1}
+    m_Color: {r: 1, g: 1, b: 1, a: 1}
+    m_UseTextColor: 0
+    m_TextColor: {r: 0.125, g: 0.231, b: 0.32, a: 1}
+    m_Audio: {fileID: 8300000, guid: 10cdef27557fdb641978267cf1354e5d, type: 3}
+    m_IsAnswer: 1
+  m_Timer: 0
+  m_RandomizeChoice: 0

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Koleksi Game · Kimee</title>
+<style>
+*{box-sizing:border-box}
+:root{font-family:ui-rounded,"Trebuchet MS",system-ui,sans-serif;color:#213d37;background:#fbf8ef}
+body{margin:0}button,input{font:inherit}button,a{touch-action:manipulation}
+main{max-width:1230px;margin:auto;padding:30px clamp(18px,5vw,70px) 64px}
+header,.filters,.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.brand{font-size:1.5rem;font-weight:900;letter-spacing:-.07em;color:#126d5b}
+h1{margin:38px 0 20px;font-size:clamp(2.5rem,6vw,4.6rem);line-height:1;letter-spacing:-.065em}
+.filters{margin:0 0 24px}.count{color:#465e55}input{border:1px solid #a1b3a5;border-radius:100px;padding:.7rem 1rem;background:white;color:inherit;max-width:100%;width:225px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(210px,100%),1fr));gap:18px}
+.card{display:flex;flex-direction:column;overflow:hidden;border:1px solid #ced7c9;border-radius:16px;text-decoration:none;color:inherit;background:#fff;box-shadow:0 3px 0 #d9ded0}
+.card:hover{border-color:#32836b;box-shadow:0 3px 0 #32836b}.art{aspect-ratio:16/9;background:var(--tint);display:grid;place-items:center}
+.art img{display:block;width:100%;height:100%;object-fit:cover;min-height:0}
+.c0{--tint:#c5e6d5}.c1{--tint:#ffe0af}.c2{--tint:#cde3f3}.c3{--tint:#f8d6c9}
+.play-art{display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:#fff9;color:#34594e}
+.name{padding:16px;font-size:1.1rem;font-weight:700}
+:focus-visible{outline:3px solid #075fa0;outline-offset:2px}
+#player{position:fixed;inset:0;display:flex;flex-direction:column;background:#0d1917}
+.bar{background:#fffdf6;min-height:48px;padding:5px 16px;justify-content:flex-start;flex-wrap:nowrap}
+.bar strong{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.back{background:#176655;color:white;border:0;border-radius:100px;padding:7px 16px;cursor:pointer;font-weight:bold;white-space:nowrap}
+#player iframe{width:100%;flex:1;min-height:0;border:0}
+[hidden]{display:none!important}
+@media(max-width:500px){main{padding-top:20px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.name{font-size:1rem;padding:12px}.filters input{width:170px}}
+</style>
+</head>
+<body>
+<main id="catalog">
+<header><span class="brand">Kimee</span></header>
+<h1>Koleksi Game</h1>
+<div class="filters"><span class="count" id="count" aria-live="polite">{{COUNT}} game</span><input type="search" id="search" aria-label="Cari game" placeholder="Cari game…"></div>
+<div class="grid">{{CARDS}}</div>
+<p id="empty" hidden>Game tidak ditemukan.</p>
+</main>
+<section id="player" aria-label="Game" hidden>
+<div class="bar"><button class="back" type="button">← Menu</button><strong id="now"></strong></div>
+</section>
+<script>
+const catalog = document.querySelector('#catalog'), player = document.querySelector('#player');
+const cards = Array.from(catalog.querySelectorAll('.card')), search = document.querySelector('#search');
+const back = document.querySelector('.back');
+let active = null;
+function showRoute() {
+  const card = cards.find(c => '#' + c.getAttribute('href') === location.hash);
+  if (active === card && card) return;
+  player.querySelector('iframe')?.remove();
+  catalog.hidden = !!card;
+  player.hidden = !card;
+  if (card) {
+    const frame = document.createElement('iframe');
+    frame.title = card.querySelector('.name').textContent;
+    document.querySelector('#now').textContent = frame.title;
+    frame.allow = 'autoplay; fullscreen'; frame.allowFullscreen = true;
+    frame.src = card.href;
+    player.append(frame);
+    back.focus();
+  } else if (active) active.focus();
+  active = card;
+}
+cards.forEach(card => card.addEventListener('click', e => {
+  if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+  e.preventDefault();
+  history.pushState({fromMenu:true}, '', '#' + card.getAttribute('href'));
+  showRoute();
+}));
+back.addEventListener('click', () => {
+  if (history.state?.fromMenu) history.back();
+  else {history.replaceState(null, '', location.pathname + location.search); showRoute();}
+});
+window.addEventListener('popstate', showRoute);
+window.addEventListener('hashchange', showRoute);
+search.addEventListener('input', () => {
+  const query = search.value.trim().toLowerCase();
+  let found = 0;
+  for (const card of cards) {
+    card.hidden = !card.querySelector('.name').textContent.toLowerCase().includes(query);
+    if (!card.hidden) found++;
+  }
+  document.querySelector('#count').textContent = found + ' game';
+  document.querySelector('#empty').hidden = found > 0;
+});
+showRoute();
+</script>
+</body></html>

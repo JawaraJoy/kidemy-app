@@ -1,0 +1,94 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dad1539f349426c4e8f1b07095f2488f, type: 3}
+  m_Name: SO_HomeSweetRooms_A_003
+  m_EditorClassIdentifier: Assembly-CSharp::EduGame.SO_QuestDragNDrop
+  m_Id: HomeSweetRooms_A_003
+  m_Title: Home Sweet Rooms
+  m_Category: 0
+  m_Character: {fileID: 11400000, guid: 3ffdcd2a59f2a934e8cbef1f048d8760, type: 2}
+  m_ImagePrefab: {fileID: 0}
+  m_ConstraintCount: 0
+  m_MultipleQuestImages: []
+  m_Question:
+    m_Image: {fileID: 0}
+    m_Text: Put things in the right room
+    m_FormatedText: {fileID: 0}
+    m_ImageColor: {r: 1, g: 1, b: 1, a: 1}
+    m_Color: {r: 1, g: 1, b: 1, a: 1}
+    m_UseTextColor: 0
+    m_TextColor: {r: 0.125, g: 0.231, b: 0.32, a: 1}
+    m_Audio: {fileID: 8300000, guid: 98831cfc3444d8c46b199a845ab9f8ff, type: 3}
+  m_AutoSubmit: 1
+  m_Score: 10
+  m_TresholdTime: 20
+  m_Groups:
+  - m_Label:
+      m_Image: {fileID: 21300000, guid: 3fa57926b4d7f74428349d6742a5196c, type: 3}
+      m_Text: Kitchen
+      m_FormatedText: {fileID: 0}
+      m_ImageColor: {r: 1, g: 1, b: 1, a: 1}
+      m_Color: {r: 1, g: 1, b: 1, a: 1}
+      m_UseTextColor: 0
+      m_TextColor: {r: 0.125, g: 0.231, b: 0.32, a: 1}
+      m_Audio: {fileID: 8300000, guid: 1db455de6f74eb94d904e957b5c97237, type: 3}
+    m_Limit: 1
+    m_Labels:
+    - m_Image: {fileID: 21300000, guid: 8e99e7d5304080d4eb1269a68b946c22, type: 3}
+      m_Text: Plate
+      m_FormatedText: {fileID: 0}
+      m_ImageColor: {r: 1, g: 1, b: 1, a: 1}
+      m_Color: {r: 1, g: 1, b: 1, a: 1}
+      m_UseTextColor: 0
+      m_TextColor: {r: 0.125, g: 0.231, b: 0.32, a: 1}
+      m_Audio: {fileID: 8300000, guid: 174fa705cfad0894c84f1fd34bfb197e, type: 3}
+  - m_Label:
+      m_Image: {fileID: 21300000, guid: c696f271bf601724ebe27f4eb15510e7, type: 3}
+      m_Text: Bedroom
+      m_FormatedText: {fileID: 0}
+      m_ImageColor: {r: 1, g: 1, b: 1, a: 1}
+      m_Color: {r: 1, g: 1, b: 1, a: 1}
+      m_UseTextColor: 0
+      m_TextColor: {r: 0.125, g: 0.231, b: 0.32, a: 1}
+      m_Audio: {fileID: 8300000, guid: b7754ab2b73e8744fa1ad200dfe3afaa, type: 3}
+    m_Limit: 1
+    m_Labels:
+    - m_Image: {fileID: 21300000, guid: 0f5cbcf5a444fc81d96c4ae8382ba010, type: 3}
+      m_Text: Pajamas
+      m_FormatedText: {fileID: 0}
+      m_ImageColor: {r: 1, g: 1, b: 1, a: 1}
+      m_Color: {r: 1, g: 1, b: 1, a: 1}
+      m_UseTextColor: 0
+      m_TextColor: {r: 0.125, g: 0.231, b: 0.32, a: 1}
+      m_Audio: {fileID: 8300000, guid: 6289ba57b6d752842aac599600920ef9, type: 3}
+  - m_Label:
+      m_Image: {fileID: 21300000, guid: f7baab1dd47b4bc4e9c61a3955cc20e0, type: 3}
+      m_Text: Bathroom
+      m_FormatedText: {fileID: 0}
+      m_ImageColor: {r: 1, g: 1, b: 1, a: 1}
+      m_Color: {r: 1, g: 1, b: 1, a: 1}
+      m_UseTextColor: 0
+      m_TextColor: {r: 0.125, g: 0.231, b: 0.32, a: 1}
+      m_Audio: {fileID: 8300000, guid: 37bf6518d8441cf41ae30555d41904e9, type: 3}
+    m_Limit: 1
+    m_Labels:
+    - m_Image: {fileID: 21300000, guid: 546a7ac0c7f510a46807d74ec1d50880, type: 3}
+      m_Text: Shampoo
+      m_FormatedText: {fileID: 0}
+      m_ImageColor: {r: 1, g: 1, b: 1, a: 1}
+      m_Color: {r: 1, g: 1, b: 1, a: 1}
+      m_UseTextColor: 0
+      m_TextColor: {r: 0.125, g: 0.231, b: 0.32, a: 1}
+      m_Audio: {fileID: 8300000, guid: 8b25d86ecffd8b64db9c561f2ce866d6, type: 3}
+  m_RandomizeChoice: 1
+  m_AnswerInOrder: 0
+  m_Timer: 0

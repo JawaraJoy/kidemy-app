@@ -1,0 +1,114 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3d8e7f44b3809ff4696c9117ea9b2d1c, type: 3}
+  m_Name: SO_CountUpToTen_A_004
+  m_EditorClassIdentifier: Assembly-CSharp::Rush.Kidemy.OrderedTrayQuestion
+  m_Id: CountUpToTen_A_004
+  m_Title: Count Up to Ten
+  m_Category: 0
+  m_Character: {fileID: 11400000, guid: 7300581e70cc4a4449ab43d226480236, type: 2}
+  m_ImagePrefab: {fileID: 0}
+  m_ConstraintCount: 0
+  m_MultipleQuestImages: []
+  m_Question:
+    m_Image: {fileID: 0}
+    m_Text: Put the numbers in order
+    m_FormatedText: {fileID: 0}
+    m_ImageColor: {r: 1, g: 1, b: 1, a: 1}
+    m_Color: {r: 1, g: 1, b: 1, a: 1}
+    m_UseTextColor: 0
+    m_TextColor: {r: 0.125, g: 0.231, b: 0.32, a: 1}
+    m_Audio: {fileID: 8300000, guid: eef913cd928732843b74a1f726025bdf, type: 3}
+  m_AutoSubmit: 1
+  m_Score: 10
+  m_TresholdTime: 20
+  m_Groups:
+  - m_Label:
+      m_Image: {fileID: 0}
+      m_Text: 1
+      m_FormatedText: {fileID: 0}
+      m_ImageColor: {r: 1, g: 1, b: 1, a: 1}
+      m_Color: {r: 1, g: 1, b: 1, a: 1}
+      m_UseTextColor: 0
+      m_TextColor: {r: 0.125, g: 0.231, b: 0.32, a: 1}
+      m_Audio: {fileID: 0}
+    m_Limit: 1
+    m_Labels:
+    - m_Image: {fileID: 0}
+      m_Text: 7
+      m_FormatedText: {fileID: 0}
+      m_ImageColor: {r: 1, g: 1, b: 1, a: 1}
+      m_Color: {r: 1, g: 1, b: 1, a: 1}
+      m_UseTextColor: 0
+      m_TextColor: {r: 0.125, g: 0.231, b: 0.32, a: 1}
+      m_Audio: {fileID: 8300000, guid: 4921ee077fda2004eab5766f4f4921d1, type: 3}
+  - m_Label:
+      m_Image: {fileID: 0}
+      m_Text: 2
+      m_FormatedText: {fileID: 0}
+      m_ImageColor: {r: 1, g: 1, b: 1, a: 1}
+      m_Color: {r: 1, g: 1, b: 1, a: 1}
+      m_UseTextColor: 0
+      m_TextColor: {r: 0.125, g: 0.231, b: 0.32, a: 1}
+      m_Audio: {fileID: 0}
+    m_Limit: 1
+    m_Labels:
+    - m_Image: {fileID: 0}
+      m_Text: 8
+      m_FormatedText: {fileID: 0}
+      m_ImageColor: {r: 1, g: 1, b: 1, a: 1}
+      m_Color: {r: 1, g: 1, b: 1, a: 1}
+      m_UseTextColor: 0
+      m_TextColor: {r: 0.125, g: 0.231, b: 0.32, a: 1}
+      m_Audio: {fileID: 8300000, guid: 96bb25bc4e600b54aa11c9bc613760a2, type: 3}
+  - m_Label:
+      m_Image: {fileID: 0}
+      m_Text: 3
+      m_FormatedText: {fileID: 0}
+      m_ImageColor: {r: 1, g: 1, b: 1, a: 1}
+      m_Color: {r: 1, g: 1, b: 1, a: 1}
+      m_UseTextColor: 0
+      m_TextColor: {r: 0.125, g: 0.231, b: 0.32, a: 1}
+      m_Audio: {fileID: 0}
+    m_Limit: 1
+    m_Labels:
+    - m_Image: {fileID: 0}
+      m_Text: 9
+      m_FormatedText: {fileID: 0}
+      m_ImageColor: {r: 1, g: 1, b: 1, a: 1}
+      m_Color: {r: 1, g: 1, b: 1, a: 1}
+      m_UseTextColor: 0
+      m_TextColor: {r: 0.125, g: 0.231, b: 0.32, a: 1}
+      m_Audio: {fileID: 8300000, guid: 570aa6dffe68f0f42b5eaa5012b410be, type: 3}
+  - m_Label:
+      m_Image: {fileID: 0}
+      m_Text: 4
+      m_FormatedText: {fileID: 0}
+      m_ImageColor: {r: 1, g: 1, b: 1, a: 1}
+      m_Color: {r: 1, g: 1, b: 1, a: 1}
+      m_UseTextColor: 0
+      m_TextColor: {r: 0.125, g: 0.231, b: 0.32, a: 1}
+      m_Audio: {fileID: 0}
+    m_Limit: 1
+    m_Labels:
+    - m_Image: {fileID: 0}
+      m_Text: 10
+      m_FormatedText: {fileID: 0}
+      m_ImageColor: {r: 1, g: 1, b: 1, a: 1}
+      m_Color: {r: 1, g: 1, b: 1, a: 1}
+      m_UseTextColor: 0
+      m_TextColor: {r: 0.125, g: 0.231, b: 0.32, a: 1}
+      m_Audio: {fileID: 8300000, guid: fffde3826c1257d409d6b9595d6b2912, type: 3}
+  m_RandomizeChoice: 0
+  m_AnswerInOrder: 0
+  m_Timer: 0
+  m_TrayOrder: 02000000000000000300000001000000i

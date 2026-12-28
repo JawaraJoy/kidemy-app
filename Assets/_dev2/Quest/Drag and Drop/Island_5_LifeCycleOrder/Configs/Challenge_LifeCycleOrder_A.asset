@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 03830a30161896548ad60f71ef12271d, type: 3}
+  m_Name: Challenge_LifeCycleOrder_A
+  m_EditorClassIdentifier: Assembly-CSharp::EduGame.ChallengeConfig
+  m_Background: {fileID: 21300000, guid: cf45d2cde343f13ed87fd98a1b1163be, type: 3}
+  m_ConffetyVFXPrefab: {fileID: 6391076248617746661, guid: 9c831dc923a84ea4f81165339485f098, type: 3}
+  m_ChoicePrefab: {fileID: 0}
+  m_QuestLayoutPrefabs: {fileID: 2004, guid: dff6c4a18bac435e489d2f3f79e397fa, type: 3}
+  m_ReactionPanelPrefab: {fileID: 2280316910148446087, guid: 90dbb441090ac074e9410b416243062e, type: 3}
+  m_ResultPanelPrefab: {fileID: 4395721995340702901, guid: 82fc430240f383547805088edce2f7a3, type: 3}
+  m_Character: {fileID: 11400000, guid: 3ffdcd2a59f2a934e8cbef1f048d8760, type: 2}
+  m_SceneConfig: {fileID: 11400000, guid: 6e05a205ce5054e6055a94e33f4a1e15, type: 2}
+  m_QuestConfigs:
+  - {fileID: 11400000, guid: 03304699ad04567495dd64b0882ed3a3, type: 2}
+  - {fileID: 11400000, guid: 3c3ecc2645dfcd27e9332cfe6f741ad1, type: 2}
+  - {fileID: 11400000, guid: 3a9aadb6e2453645e982e9ba5e6ca19f, type: 2}
+  - {fileID: 11400000, guid: 8abb27077657ccc035b54c516868211d, type: 2}
+  - {fileID: 11400000, guid: fcb0468b8bdb753f60bad97f08486f3f, type: 2}
+  m_Id: LifeCycleOrder

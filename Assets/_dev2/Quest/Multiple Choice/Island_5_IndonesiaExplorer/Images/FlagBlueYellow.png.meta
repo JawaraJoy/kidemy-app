@@ -1,0 +1,1094 @@
+fileFormatVersion: 2
+guid: 1b2db80f7e049b14d823e8ae90d77d57
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2742335483459583867
+    second: FlagBlueYellow_0
+  - first:
+      213: 2493811775734071118
+    second: FlagBlueYellow_1
+  - first:
+      213: -1631842687624633270
+    second: FlagBlueYellow_2
+  - first:
+      213: -4003302886830461394
+    second: FlagBlueYellow_3
+  - first:
+      213: -8019178349604471346
+    second: FlagBlueYellow_4
+  - first:
+      213: 5471562847071091356
+    second: FlagBlueYellow_5
+  - first:
+      213: -4205330693787144699
+    second: FlagBlueYellow_6
+  - first:
+      213: 3076318372052812734
+    second: FlagBlueYellow_7
+  - first:
+      213: 8577902095790476381
+    second: FlagBlueYellow_8
+  - first:
+      213: 8872219213953708707
+    second: FlagBlueYellow_9
+  - first:
+      213: -356949193898097910
+    second: FlagBlueYellow_10
+  - first:
+      213: -6842376577851384939
+    second: FlagBlueYellow_11
+  - first:
+      213: -463264633945380053
+    second: FlagBlueYellow_12
+  - first:
+      213: -6078038270736932589
+    second: FlagBlueYellow_13
+  - first:
+      213: 6188139579315369833
+    second: FlagBlueYellow_14
+  - first:
+      213: 3857036238092722946
+    second: FlagBlueYellow_15
+  - first:
+      213: 5106796705307884298
+    second: FlagBlueYellow_16
+  - first:
+      213: 7779273690059429406
+    second: FlagBlueYellow_17
+  - first:
+      213: -2204874993065036311
+    second: FlagBlueYellow_18
+  - first:
+      213: -3183918072988991990
+    second: FlagBlueYellow_19
+  - first:
+      213: 7172764711321372659
+    second: FlagBlueYellow_20
+  - first:
+      213: 1174098765447236775
+    second: FlagBlueYellow_21
+  - first:
+      213: -5804304143066337851
+    second: FlagBlueYellow_22
+  - first:
+      213: 3545204023364430090
+    second: FlagBlueYellow_23
+  - first:
+      213: 1448081461542882053
+    second: FlagBlueYellow_24
+  - first:
+      213: -5625367844345471231
+    second: FlagBlueYellow_25
+  - first:
+      213: -3831811510983880374
+    second: FlagBlueYellow_26
+  - first:
+      213: -4058314479023028800
+    second: FlagBlueYellow_27
+  - first:
+      213: -5751800197340281569
+    second: FlagBlueYellow_28
+  - first:
+      213: 1801289346431496529
+    second: FlagBlueYellow_29
+  - first:
+      213: 1873720514029578322
+    second: FlagBlueYellow_30
+  - first:
+      213: -7951089705430582948
+    second: FlagBlueYellow_31
+  - first:
+      213: 5324607677846922858
+    second: FlagBlueYellow_32
+  - first:
+      213: 7143975608233173129
+    second: FlagBlueYellow_33
+  - first:
+      213: 9214197839231237194
+    second: FlagBlueYellow_34
+  - first:
+      213: -8660763195639797436
+    second: FlagBlueYellow_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FlagBlueYellow_0
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 1180
+        width: 118
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7fbe8ab79bbe0620800000000000000
+      internalID: 2742335483459583867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBlueYellow_1
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 1082
+        width: 182
+        height: 142
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4fb055e89ccb9220800000000000000
+      internalID: 2493811775734071118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBlueYellow_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1235
+        height: 1170
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a44a0d2b8b78a59e0800000000000000
+      internalID: -1631842687624633270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBlueYellow_3
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 905
+        width: 214
+        height: 261
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2eac2e1c396178c0800000000000000
+      internalID: -4003302886830461394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBlueYellow_4
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 1094
+        width: 11
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecd725947c726b090800000000000000
+      internalID: -8019178349604471346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBlueYellow_5
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 1082
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9ab5e97b65eeeb40800000000000000
+      internalID: 5471562847071091356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBlueYellow_6
+      rect:
+        serializedVersion: 2
+        x: 504
+        y: 1088
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50e25c9c30aa3a5c0800000000000000
+      internalID: -4205330693787144699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBlueYellow_7
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1086
+        width: 9
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb34736a24741ba20800000000000000
+      internalID: 3076318372052812734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBlueYellow_8
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 1085
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d5c8ba92284da0770800000000000000
+      internalID: 8577902095790476381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBlueYellow_9
+      rect:
+        serializedVersion: 2
+        x: 458
+        y: 1044
+        width: 27
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a23b193e54702b70800000000000000
+      internalID: 8872219213953708707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBlueYellow_10
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 1042
+        width: 10
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0387de699cdb0bf0800000000000000
+      internalID: -356949193898097910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBlueYellow_11
+      rect:
+        serializedVersion: 2
+        x: 825
+        y: 1048
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59b17b141cefa01a0800000000000000
+      internalID: -6842376577851384939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBlueYellow_12
+      rect:
+        serializedVersion: 2
+        x: 503
+        y: 1016
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2b2fa815472299f0800000000000000
+      internalID: -463264633945380053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBlueYellow_13
+      rect:
+        serializedVersion: 2
+        x: 505
+        y: 1035
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 311ee75456876aba0800000000000000
+      internalID: -6078038270736932589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBlueYellow_14
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 1034
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 967b0a54920b0e550800000000000000
+      internalID: 6188139579315369833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBlueYellow_15
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 996
+        width: 21
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2036359e502f68530800000000000000
+      internalID: 3857036238092722946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBlueYellow_16
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 1008
+        width: 28
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0bf208eb8cfed640800000000000000
+      internalID: 5106796705307884298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBlueYellow_17
+      rect:
+        serializedVersion: 2
+        x: 965
+        y: 889
+        width: 23
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e16d88a643885fb60800000000000000
+      internalID: 7779273690059429406
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBlueYellow_18
+      rect:
+        serializedVersion: 2
+        x: 975
+        y: 897
+        width: 25
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e5773030e5b661e0800000000000000
+      internalID: -2204874993065036311
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBlueYellow_19
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 835
+        width: 43
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0e7b89b16370d3d0800000000000000
+      internalID: -3183918072988991990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBlueYellow_20
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 887
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f784c38087ca8360800000000000000
+      internalID: 7172764711321372659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBlueYellow_21
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 831
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ac05b54b9c3b4010800000000000000
+      internalID: 1174098765447236775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBlueYellow_22
+      rect:
+        serializedVersion: 2
+        x: 1055
+        y: 805
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cde3386228f27fa0800000000000000
+      internalID: -5804304143066337851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBlueYellow_23
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 813
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a092ce4a648133130800000000000000
+      internalID: 3545204023364430090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBlueYellow_24
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 754
+        width: 6
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50b8711ca6e981410800000000000000
+      internalID: 1448081461542882053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBlueYellow_25
+      rect:
+        serializedVersion: 2
+        x: 1137
+        y: 527
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10f12e200cdaee1b0800000000000000
+      internalID: -5625367844345471231
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBlueYellow_26
+      rect:
+        serializedVersion: 2
+        x: 1061
+        y: 471
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a419d898bbba2dac0800000000000000
+      internalID: -3831811510983880374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBlueYellow_27
+      rect:
+        serializedVersion: 2
+        x: 1123
+        y: 463
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c50203bb78fda7c0800000000000000
+      internalID: -4058314479023028800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBlueYellow_28
+      rect:
+        serializedVersion: 2
+        x: 1139
+        y: 471
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f15c282e1308d20b0800000000000000
+      internalID: -5751800197340281569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBlueYellow_29
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 433
+        width: 33
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 151bebfed177ff810800000000000000
+      internalID: 1801289346431496529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBlueYellow_30
+      rect:
+        serializedVersion: 2
+        x: 1043
+        y: 385
+        width: 21
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 258681f41eac00a10800000000000000
+      internalID: 1873720514029578322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBlueYellow_31
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 337
+        width: 23
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c597b822a0e08a190800000000000000
+      internalID: -7951089705430582948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBlueYellow_32
+      rect:
+        serializedVersion: 2
+        x: 1021
+        y: 312
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a662266d87ec4e940800000000000000
+      internalID: 5324607677846922858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBlueYellow_33
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 214
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9802bcc17ff742360800000000000000
+      internalID: 7143975608233173129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBlueYellow_34
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 224
+        width: 9
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4cbc89ad186fdf70800000000000000
+      internalID: 9214197839231237194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FlagBlueYellow_35
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 200
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 449ec10a2c9cec780800000000000000
+      internalID: -8660763195639797436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      FlagBlueYellow_0: 2742335483459583867
+      FlagBlueYellow_1: 2493811775734071118
+      FlagBlueYellow_10: -356949193898097910
+      FlagBlueYellow_11: -6842376577851384939
+      FlagBlueYellow_12: -463264633945380053
+      FlagBlueYellow_13: -6078038270736932589
+      FlagBlueYellow_14: 6188139579315369833
+      FlagBlueYellow_15: 3857036238092722946
+      FlagBlueYellow_16: 5106796705307884298
+      FlagBlueYellow_17: 7779273690059429406
+      FlagBlueYellow_18: -2204874993065036311
+      FlagBlueYellow_19: -3183918072988991990
+      FlagBlueYellow_2: -1631842687624633270
+      FlagBlueYellow_20: 7172764711321372659
+      FlagBlueYellow_21: 1174098765447236775
+      FlagBlueYellow_22: -5804304143066337851
+      FlagBlueYellow_23: 3545204023364430090
+      FlagBlueYellow_24: 1448081461542882053
+      FlagBlueYellow_25: -5625367844345471231
+      FlagBlueYellow_26: -3831811510983880374
+      FlagBlueYellow_27: -4058314479023028800
+      FlagBlueYellow_28: -5751800197340281569
+      FlagBlueYellow_29: 1801289346431496529
+      FlagBlueYellow_3: -4003302886830461394
+      FlagBlueYellow_30: 1873720514029578322
+      FlagBlueYellow_31: -7951089705430582948
+      FlagBlueYellow_32: 5324607677846922858
+      FlagBlueYellow_33: 7143975608233173129
+      FlagBlueYellow_34: 9214197839231237194
+      FlagBlueYellow_35: -8660763195639797436
+      FlagBlueYellow_4: -8019178349604471346
+      FlagBlueYellow_5: 5471562847071091356
+      FlagBlueYellow_6: -4205330693787144699
+      FlagBlueYellow_7: 3076318372052812734
+      FlagBlueYellow_8: 8577902095790476381
+      FlagBlueYellow_9: 8872219213953708707
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

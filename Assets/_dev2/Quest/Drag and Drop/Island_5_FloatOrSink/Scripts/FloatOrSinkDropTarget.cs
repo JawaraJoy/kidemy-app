@@ -12,6 +12,7 @@ namespace Rush.Kidemy
 
         private Color m_SurfaceColor;
         private Color m_BorderColor;
+        private bool m_Available;
 
         private void Awake()
         {
@@ -21,8 +22,15 @@ namespace Rush.Kidemy
 
         public void SetHovered(bool hovered)
         {
-            m_Surface.color = hovered ? m_HoverSurfaceColor : m_SurfaceColor;
-            m_Border.color = hovered ? m_HoverBorderColor : m_BorderColor;
+            float strength = hovered ? 1f : m_Available ? 0.55f : 0f;
+            m_Surface.color = Color.Lerp(m_SurfaceColor, m_HoverSurfaceColor, strength);
+            m_Border.color = Color.Lerp(m_BorderColor, m_HoverBorderColor, strength);
+        }
+
+        public void SetAvailable(bool available)
+        {
+            m_Available = available;
+            SetHovered(false);
         }
     }
 }

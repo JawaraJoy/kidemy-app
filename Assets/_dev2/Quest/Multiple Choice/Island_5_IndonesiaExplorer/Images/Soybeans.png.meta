@@ -1,0 +1,1120 @@
+fileFormatVersion: 2
+guid: b948a44d4b3446e42ba4ab4b4aa206d1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5621792567177982473
+    second: Soybeans_0
+  - first:
+      213: -2247685494557380729
+    second: Soybeans_1
+  - first:
+      213: 39089662966527541
+    second: Soybeans_2
+  - first:
+      213: -145441478580132446
+    second: Soybeans_3
+  - first:
+      213: 676046243423418243
+    second: Soybeans_4
+  - first:
+      213: 2298111809904291893
+    second: Soybeans_5
+  - first:
+      213: 1623604667032948384
+    second: Soybeans_6
+  - first:
+      213: 7089453506983556067
+    second: Soybeans_7
+  - first:
+      213: 2274575359071200995
+    second: Soybeans_8
+  - first:
+      213: -6805685526258315224
+    second: Soybeans_9
+  - first:
+      213: 6495416727250808265
+    second: Soybeans_10
+  - first:
+      213: 7792479980576949184
+    second: Soybeans_11
+  - first:
+      213: 5166202196861771077
+    second: Soybeans_12
+  - first:
+      213: -1188892897939280584
+    second: Soybeans_13
+  - first:
+      213: 3324075890386874135
+    second: Soybeans_14
+  - first:
+      213: 6924525431563206306
+    second: Soybeans_15
+  - first:
+      213: 1514005327425864546
+    second: Soybeans_16
+  - first:
+      213: 5118944677287575343
+    second: Soybeans_17
+  - first:
+      213: -7968809271986681952
+    second: Soybeans_18
+  - first:
+      213: 2694600071908110498
+    second: Soybeans_19
+  - first:
+      213: 3590392525202392767
+    second: Soybeans_20
+  - first:
+      213: 1713580605405809466
+    second: Soybeans_21
+  - first:
+      213: -3641933847275200678
+    second: Soybeans_22
+  - first:
+      213: 5244639410615127138
+    second: Soybeans_23
+  - first:
+      213: 3664568569361552926
+    second: Soybeans_24
+  - first:
+      213: -4762219456455370628
+    second: Soybeans_25
+  - first:
+      213: -1032608267016337032
+    second: Soybeans_26
+  - first:
+      213: 7245300157922569417
+    second: Soybeans_27
+  - first:
+      213: -342784118198653514
+    second: Soybeans_28
+  - first:
+      213: -4421032266957569528
+    second: Soybeans_29
+  - first:
+      213: -4317799086694684149
+    second: Soybeans_30
+  - first:
+      213: -4447733630112852602
+    second: Soybeans_31
+  - first:
+      213: 3838419601890014609
+    second: Soybeans_32
+  - first:
+      213: -4564034526659004346
+    second: Soybeans_33
+  - first:
+      213: -1657374262244659705
+    second: Soybeans_34
+  - first:
+      213: -5255238713316222106
+    second: Soybeans_35
+  - first:
+      213: -6918694644185543802
+    second: Soybeans_36
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Soybeans_0
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 1074
+        width: 357
+        height: 149
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fdcc6812716bf1b0800000000000000
+      internalID: -5621792567177982473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soybeans_1
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 1110
+        width: 121
+        height: 114
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78feb1293fd9ec0e0800000000000000
+      internalID: -2247685494557380729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soybeans_2
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 1197
+        width: 50
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 536728367dfda8000800000000000000
+      internalID: 39089662966527541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soybeans_3
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 1035
+        width: 108
+        height: 169
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a5af9deeb94bfdf0800000000000000
+      internalID: -145441478580132446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soybeans_4
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 1144
+        width: 14
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3877dfef97cc16900800000000000000
+      internalID: 676046243423418243
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soybeans_5
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1148
+        width: 32
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 530b973e38884ef10800000000000000
+      internalID: 2298111809904291893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soybeans_6
+      rect:
+        serializedVersion: 2
+        x: 651
+        y: 1157
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ae4a2aa7d3388610800000000000000
+      internalID: 1623604667032948384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soybeans_7
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 1158
+        width: 7
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e3f66f276cc26260800000000000000
+      internalID: 7089453506983556067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soybeans_8
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 1156
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e6ab44ec3ae09f10800000000000000
+      internalID: 2274575359071200995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soybeans_9
+      rect:
+        serializedVersion: 2
+        x: 731
+        y: 1036
+        width: 133
+        height: 132
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8201b5a62195d81a0800000000000000
+      internalID: -6805685526258315224
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soybeans_10
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 1096
+        width: 86
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cd2ae7691b542a50800000000000000
+      internalID: 6495416727250808265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soybeans_11
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1110
+        width: 47
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c3c1a98143742c60800000000000000
+      internalID: 7792479980576949184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soybeans_12
+      rect:
+        serializedVersion: 2
+        x: 522
+        y: 1068
+        width: 42
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54dd9cdb68902b740800000000000000
+      internalID: 5166202196861771077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soybeans_13
+      rect:
+        serializedVersion: 2
+        x: 743
+        y: 1110
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83d28565534308fe0800000000000000
+      internalID: -1188892897939280584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soybeans_14
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 1032
+        width: 33
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71f23fc196d712e20800000000000000
+      internalID: 3324075890386874135
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soybeans_15
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 1067
+        width: 17
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2aebb7a313bd81060800000000000000
+      internalID: 6924525431563206306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soybeans_16
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 1034
+        width: 44
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2638441e2d3d20510800000000000000
+      internalID: 1514005327425864546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soybeans_17
+      rect:
+        serializedVersion: 2
+        x: 488
+        y: 1090
+        width: 28
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2f3a9a00152a0740800000000000000
+      internalID: 5118944677287575343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soybeans_18
+      rect:
+        serializedVersion: 2
+        x: 747
+        y: 1083
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a7056c003a196190800000000000000
+      internalID: -7968809271986681952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soybeans_19
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 1044
+        width: 37
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a033d12d74256520800000000000000
+      internalID: 2694600071908110498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soybeans_20
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 1050
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb608ec9af2a3d130800000000000000
+      internalID: 3590392525202392767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soybeans_21
+      rect:
+        serializedVersion: 2
+        x: 924
+        y: 1048
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3b463f4b7cd7c710800000000000000
+      internalID: 1713580605405809466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soybeans_22
+      rect:
+        serializedVersion: 2
+        x: 987
+        y: 1044
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5f90b13670457dc0800000000000000
+      internalID: -3641933847275200678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soybeans_23
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 1012
+        width: 35
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26c8ab4b1c3b8c840800000000000000
+      internalID: 5244639410615127138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soybeans_24
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 1060
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e165bd7b2b92bd230800000000000000
+      internalID: 3664568569361552926
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soybeans_25
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 1050
+        width: 55
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c78168bb2a239edb0800000000000000
+      internalID: -4762219456455370628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soybeans_26
+      rect:
+        serializedVersion: 2
+        x: 1168
+        y: 1030
+        width: 55
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8790c5c80407ba1f0800000000000000
+      internalID: -1032608267016337032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soybeans_27
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 1050
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9cc6e0c3b1a7c8460800000000000000
+      internalID: 7245300157922569417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soybeans_28
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 0
+        width: 1215
+        height: 1037
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bdaf1029af2e3bf0800000000000000
+      internalID: -342784118198653514
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soybeans_29
+      rect:
+        serializedVersion: 2
+        x: 1011
+        y: 1028
+        width: 23
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 802447ba39655a2c0800000000000000
+      internalID: -4421032266957569528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soybeans_30
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 1015
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0aae0a7b981414c0800000000000000
+      internalID: -4317799086694684149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soybeans_31
+      rect:
+        serializedVersion: 2
+        x: 1198
+        y: 972
+        width: 27
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 685909914d97642c0800000000000000
+      internalID: -4447733630112852602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soybeans_32
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 980
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 195fc858a4ec44530800000000000000
+      internalID: 3838419601890014609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soybeans_33
+      rect:
+        serializedVersion: 2
+        x: 1228
+        y: 980
+        width: 11
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6483fdf77ca49a0c0800000000000000
+      internalID: -4564034526659004346
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soybeans_34
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 553
+        width: 5
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70e280fb3e2dff8e0800000000000000
+      internalID: -1657374262244659705
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soybeans_35
+      rect:
+        serializedVersion: 2
+        x: 1163
+        y: 196
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66bd7e2db34a117b0800000000000000
+      internalID: -5255238713316222106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Soybeans_36
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 25
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68b4cefb0ebdbff90800000000000000
+      internalID: -6918694644185543802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Soybeans_0: -5621792567177982473
+      Soybeans_1: -2247685494557380729
+      Soybeans_10: 6495416727250808265
+      Soybeans_11: 7792479980576949184
+      Soybeans_12: 5166202196861771077
+      Soybeans_13: -1188892897939280584
+      Soybeans_14: 3324075890386874135
+      Soybeans_15: 6924525431563206306
+      Soybeans_16: 1514005327425864546
+      Soybeans_17: 5118944677287575343
+      Soybeans_18: -7968809271986681952
+      Soybeans_19: 2694600071908110498
+      Soybeans_2: 39089662966527541
+      Soybeans_20: 3590392525202392767
+      Soybeans_21: 1713580605405809466
+      Soybeans_22: -3641933847275200678
+      Soybeans_23: 5244639410615127138
+      Soybeans_24: 3664568569361552926
+      Soybeans_25: -4762219456455370628
+      Soybeans_26: -1032608267016337032
+      Soybeans_27: 7245300157922569417
+      Soybeans_28: -342784118198653514
+      Soybeans_29: -4421032266957569528
+      Soybeans_3: -145441478580132446
+      Soybeans_30: -4317799086694684149
+      Soybeans_31: -4447733630112852602
+      Soybeans_32: 3838419601890014609
+      Soybeans_33: -4564034526659004346
+      Soybeans_34: -1657374262244659705
+      Soybeans_35: -5255238713316222106
+      Soybeans_36: -6918694644185543802
+      Soybeans_4: 676046243423418243
+      Soybeans_5: 2298111809904291893
+      Soybeans_6: 1623604667032948384
+      Soybeans_7: 7089453506983556067
+      Soybeans_8: 2274575359071200995
+      Soybeans_9: -6805685526258315224
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

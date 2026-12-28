@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dad1539f349426c4e8f1b07095f2488f, type: 3}
+  m_Name: SO_RainyOrSunny_A_005
+  m_EditorClassIdentifier: Assembly-CSharp::EduGame.SO_QuestDragNDrop
+  m_Id: RainyOrSunny_A_005
+  m_Title: Rainy or Sunny
+  m_Category: 4
+  m_Character: {fileID: 11400000, guid: 3ffdcd2a59f2a934e8cbef1f048d8760, type: 2}
+  m_ImagePrefab: {fileID: 0}
+  m_ConstraintCount: 0
+  m_MultipleQuestImages: []
+  m_Question:
+    m_Image: {fileID: 0}
+    m_Text: Rainy day or sunny day?
+    m_FormatedText: {fileID: 0}
+    m_ImageColor: {r: 1, g: 1, b: 1, a: 1}
+    m_Color: {r: 1, g: 1, b: 1, a: 1}
+    m_UseTextColor: 0
+    m_TextColor: {r: 1, g: 1, b: 1, a: 1}
+    m_Audio: {fileID: 8300000, guid: 6600de1af7030464c939a02f46b8c46e, type: 3}
+  m_AutoSubmit: 1
+  m_Score: 10
+  m_TresholdTime: 0
+  m_Groups:
+  - m_Label:
+      m_Image: {fileID: 21300000, guid: 4641b6998c645964a9e7e5b9406be66b, type: 3}
+      m_Text: Rainy
+      m_FormatedText: {fileID: 0}
+      m_ImageColor: {r: 1, g: 1, b: 1, a: 1}
+      m_Color: {r: 1, g: 1, b: 1, a: 1}
+      m_UseTextColor: 0
+      m_TextColor: {r: 1, g: 1, b: 1, a: 1}
+      m_Audio: {fileID: 8300000, guid: ac65daa752863474a85d76d6ff628f5a, type: 3}
+    m_Limit: 1
+    m_Labels:
+    - m_Image: {fileID: 21300000, guid: ecfb38fc24174658bd11be71395661bf, type: 3}
+      m_Text: Puddle
+      m_FormatedText: {fileID: 0}
+      m_ImageColor: {r: 1, g: 1, b: 1, a: 1}
+      m_Color: {r: 1, g: 1, b: 1, a: 1}
+      m_UseTextColor: 0
+      m_TextColor: {r: 1, g: 1, b: 1, a: 1}
+      m_Audio: {fileID: 8300000, guid: ab7c1c0d6528c2b45a3da2206ac42288, type: 3}
+  - m_Label:
+      m_Image: {fileID: 21300000, guid: 9eea3dbe8a710744b965e271c11948fe, type: 3}
+      m_Text: Sunny
+      m_FormatedText: {fileID: 0}
+      m_ImageColor: {r: 1, g: 1, b: 1, a: 1}
+      m_Color: {r: 1, g: 1, b: 1, a: 1}
+      m_UseTextColor: 0
+      m_TextColor: {r: 1, g: 1, b: 1, a: 1}
+      m_Audio: {fileID: 8300000, guid: 4a532a406abb8e74e989ee4ce85315e6, type: 3}
+    m_Limit: 1
+    m_Labels: []
+  m_RandomizeChoice: 0
+  m_AnswerInOrder: 0
+  m_Timer: 0

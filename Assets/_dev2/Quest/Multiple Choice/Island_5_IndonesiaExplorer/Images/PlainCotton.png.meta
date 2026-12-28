@@ -1,0 +1,3590 @@
+fileFormatVersion: 2
+guid: efab80f48a0bce84ca2a593d659c6500
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7130650653185068650
+    second: PlainCotton_0
+  - first:
+      213: 7530187350107688594
+    second: PlainCotton_1
+  - first:
+      213: 618182010656189546
+    second: PlainCotton_2
+  - first:
+      213: -2886878959550667535
+    second: PlainCotton_3
+  - first:
+      213: 8782984183522284990
+    second: PlainCotton_4
+  - first:
+      213: -8885845843718820462
+    second: PlainCotton_5
+  - first:
+      213: 2216710247344937740
+    second: PlainCotton_6
+  - first:
+      213: -3183760141627536651
+    second: PlainCotton_7
+  - first:
+      213: 8931774461083801753
+    second: PlainCotton_8
+  - first:
+      213: -3630266988389669138
+    second: PlainCotton_9
+  - first:
+      213: 1059680823894500933
+    second: PlainCotton_10
+  - first:
+      213: 8880547795074978606
+    second: PlainCotton_11
+  - first:
+      213: 8300535505331397349
+    second: PlainCotton_12
+  - first:
+      213: -2702846406392767177
+    second: PlainCotton_13
+  - first:
+      213: 7528997484410674353
+    second: PlainCotton_14
+  - first:
+      213: 8572791136461674350
+    second: PlainCotton_15
+  - first:
+      213: 8476505975372128812
+    second: PlainCotton_16
+  - first:
+      213: 2856390064997721181
+    second: PlainCotton_17
+  - first:
+      213: -6143918644753647136
+    second: PlainCotton_18
+  - first:
+      213: 4604190277865353589
+    second: PlainCotton_19
+  - first:
+      213: -1334563722080859312
+    second: PlainCotton_20
+  - first:
+      213: -4262721743793602387
+    second: PlainCotton_21
+  - first:
+      213: -6413335281536742494
+    second: PlainCotton_22
+  - first:
+      213: 1378195263543543369
+    second: PlainCotton_23
+  - first:
+      213: -6997494637729983150
+    second: PlainCotton_24
+  - first:
+      213: -8392245189611791864
+    second: PlainCotton_25
+  - first:
+      213: -3393000917658466133
+    second: PlainCotton_26
+  - first:
+      213: -4930477409729699024
+    second: PlainCotton_27
+  - first:
+      213: -6965055841449349176
+    second: PlainCotton_28
+  - first:
+      213: -386522125603406803
+    second: PlainCotton_29
+  - first:
+      213: 789831279206173343
+    second: PlainCotton_30
+  - first:
+      213: -2592611846176914229
+    second: PlainCotton_31
+  - first:
+      213: 1952512976519325043
+    second: PlainCotton_32
+  - first:
+      213: 6015587144061481237
+    second: PlainCotton_33
+  - first:
+      213: -161264251387130162
+    second: PlainCotton_34
+  - first:
+      213: -4093762539781123813
+    second: PlainCotton_35
+  - first:
+      213: 6920093780404270481
+    second: PlainCotton_36
+  - first:
+      213: -7588444449844412457
+    second: PlainCotton_37
+  - first:
+      213: -3124849493973601183
+    second: PlainCotton_38
+  - first:
+      213: 2207886336328624574
+    second: PlainCotton_39
+  - first:
+      213: 5163536640170384906
+    second: PlainCotton_40
+  - first:
+      213: -8300151631995188943
+    second: PlainCotton_41
+  - first:
+      213: -5350983328157319667
+    second: PlainCotton_42
+  - first:
+      213: 8419023523505950420
+    second: PlainCotton_43
+  - first:
+      213: 2178178785183499190
+    second: PlainCotton_44
+  - first:
+      213: 330898504709720648
+    second: PlainCotton_45
+  - first:
+      213: 7847393371071432832
+    second: PlainCotton_46
+  - first:
+      213: 3644437014043742753
+    second: PlainCotton_47
+  - first:
+      213: 4206920961841193132
+    second: PlainCotton_48
+  - first:
+      213: -2940233177595455995
+    second: PlainCotton_49
+  - first:
+      213: 797661017790100698
+    second: PlainCotton_50
+  - first:
+      213: 3348782912941815586
+    second: PlainCotton_51
+  - first:
+      213: 4193918160988918070
+    second: PlainCotton_52
+  - first:
+      213: 4718895963871185064
+    second: PlainCotton_53
+  - first:
+      213: -253964992433082593
+    second: PlainCotton_54
+  - first:
+      213: -1577350516924829893
+    second: PlainCotton_55
+  - first:
+      213: 7175799251429305895
+    second: PlainCotton_56
+  - first:
+      213: -3226520176795270270
+    second: PlainCotton_57
+  - first:
+      213: 5640160520416854784
+    second: PlainCotton_58
+  - first:
+      213: 7118099477847889175
+    second: PlainCotton_59
+  - first:
+      213: -3155621073050496589
+    second: PlainCotton_60
+  - first:
+      213: 8872996041402886208
+    second: PlainCotton_61
+  - first:
+      213: 2433706025985520482
+    second: PlainCotton_62
+  - first:
+      213: -8006855313721025467
+    second: PlainCotton_63
+  - first:
+      213: 1089605242355051443
+    second: PlainCotton_64
+  - first:
+      213: 3349382282484717273
+    second: PlainCotton_65
+  - first:
+      213: -1738600182070982207
+    second: PlainCotton_66
+  - first:
+      213: -420013161997416581
+    second: PlainCotton_67
+  - first:
+      213: -2020999635502650867
+    second: PlainCotton_68
+  - first:
+      213: 1568667745157114933
+    second: PlainCotton_69
+  - first:
+      213: 5058429915827749499
+    second: PlainCotton_70
+  - first:
+      213: -7643394878461267254
+    second: PlainCotton_71
+  - first:
+      213: 5759258550541666067
+    second: PlainCotton_72
+  - first:
+      213: -2740518903292721835
+    second: PlainCotton_73
+  - first:
+      213: -6234728480176478187
+    second: PlainCotton_74
+  - first:
+      213: 3975464852450160847
+    second: PlainCotton_75
+  - first:
+      213: -6872370914177318193
+    second: PlainCotton_76
+  - first:
+      213: -1292602365606135528
+    second: PlainCotton_77
+  - first:
+      213: -3436337660251275125
+    second: PlainCotton_78
+  - first:
+      213: -6134450759984174533
+    second: PlainCotton_79
+  - first:
+      213: -7872866905397437278
+    second: PlainCotton_80
+  - first:
+      213: -3201995794508200938
+    second: PlainCotton_81
+  - first:
+      213: 2660759139006302217
+    second: PlainCotton_82
+  - first:
+      213: 733995241681254759
+    second: PlainCotton_83
+  - first:
+      213: 3094284980714574757
+    second: PlainCotton_84
+  - first:
+      213: 329844906863439
+    second: PlainCotton_85
+  - first:
+      213: -4660940423455187961
+    second: PlainCotton_86
+  - first:
+      213: 7111088900514791856
+    second: PlainCotton_87
+  - first:
+      213: 6128929048057181009
+    second: PlainCotton_88
+  - first:
+      213: 8028740401312146552
+    second: PlainCotton_89
+  - first:
+      213: -8717023265578402802
+    second: PlainCotton_90
+  - first:
+      213: -9060241211025478512
+    second: PlainCotton_91
+  - first:
+      213: 6344625311797351583
+    second: PlainCotton_92
+  - first:
+      213: 6396159364311936905
+    second: PlainCotton_93
+  - first:
+      213: 7303440582839689988
+    second: PlainCotton_94
+  - first:
+      213: -3710896244101000809
+    second: PlainCotton_95
+  - first:
+      213: 8553865567413010786
+    second: PlainCotton_96
+  - first:
+      213: 6560915045544758985
+    second: PlainCotton_97
+  - first:
+      213: -3530363416438005491
+    second: PlainCotton_98
+  - first:
+      213: -194740374015863932
+    second: PlainCotton_99
+  - first:
+      213: -8350533163165710081
+    second: PlainCotton_100
+  - first:
+      213: 2302433335727925738
+    second: PlainCotton_101
+  - first:
+      213: -8421282126070748533
+    second: PlainCotton_102
+  - first:
+      213: -2409009328523393400
+    second: PlainCotton_103
+  - first:
+      213: 7091378178314848158
+    second: PlainCotton_104
+  - first:
+      213: 2532155718573528535
+    second: PlainCotton_105
+  - first:
+      213: 6082042027177822075
+    second: PlainCotton_106
+  - first:
+      213: 9019277870783902832
+    second: PlainCotton_107
+  - first:
+      213: -9104579206871590896
+    second: PlainCotton_108
+  - first:
+      213: -5759626687987636272
+    second: PlainCotton_109
+  - first:
+      213: 4409925747995381078
+    second: PlainCotton_110
+  - first:
+      213: -7076351494983533740
+    second: PlainCotton_111
+  - first:
+      213: -4741337160358507403
+    second: PlainCotton_112
+  - first:
+      213: 8009914811663577853
+    second: PlainCotton_113
+  - first:
+      213: -2219345663266072448
+    second: PlainCotton_114
+  - first:
+      213: -9175900058605764495
+    second: PlainCotton_115
+  - first:
+      213: 9195192475859896173
+    second: PlainCotton_116
+  - first:
+      213: 3138061137024165111
+    second: PlainCotton_117
+  - first:
+      213: 702201450355310033
+    second: PlainCotton_118
+  - first:
+      213: 7020415429320068275
+    second: PlainCotton_119
+  - first:
+      213: 2363606727502284202
+    second: PlainCotton_120
+  - first:
+      213: 4349142648787240691
+    second: PlainCotton_121
+  - first:
+      213: 7001435263247750388
+    second: PlainCotton_122
+  - first:
+      213: 101695566843373857
+    second: PlainCotton_123
+  - first:
+      213: -8917194030472921798
+    second: PlainCotton_124
+  - first:
+      213: 8612028832896287863
+    second: PlainCotton_125
+  - first:
+      213: 2260875364912714377
+    second: PlainCotton_126
+  - first:
+      213: 1164860878410744357
+    second: PlainCotton_127
+  - first:
+      213: 2595704061795519273
+    second: PlainCotton_128
+  - first:
+      213: 1821348503650603478
+    second: PlainCotton_129
+  - first:
+      213: -3710727629020435553
+    second: PlainCotton_130
+  - first:
+      213: -6893499958941313690
+    second: PlainCotton_131
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 2
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PlainCotton_0
+      rect:
+        serializedVersion: 2
+        x: 342
+        y: 1209
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6913f7fb207da0d90800000000000000
+      internalID: -7130650653185068650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_1
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 1197
+        width: 17
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29e0f4f8f79908860800000000000000
+      internalID: 7530187350107688594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_2
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 1189
+        width: 140
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6ce2bf6349349800800000000000000
+      internalID: 618182010656189546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_3
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 1114
+        width: 100
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f4ee62b1eebfe7d0800000000000000
+      internalID: -2886878959550667535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_4
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 1201
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb558b6a49d63e970800000000000000
+      internalID: 8782984183522284990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_5
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 1155
+        width: 52
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29d224cc8422fa480800000000000000
+      internalID: -8885845843718820462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_6
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 1189
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0b96fea93653ce10800000000000000
+      internalID: 2216710247344937740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_7
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 1114
+        width: 43
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fa4e3cf40301d3d0800000000000000
+      internalID: -3183760141627536651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_8
+      rect:
+        serializedVersion: 2
+        x: 689
+        y: 1173
+        width: 48
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9985ecebc8904fb70800000000000000
+      internalID: 8931774461083801753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_9
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 1154
+        width: 55
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee6e4357863be9dc0800000000000000
+      internalID: -3630266988389669138
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_10
+      rect:
+        serializedVersion: 2
+        x: 900
+        y: 1191
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 546668b481eb4be00800000000000000
+      internalID: 1059680823894500933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_11
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 1189
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2392502b2b0e3b70800000000000000
+      internalID: 8880547795074978606
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_12
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 1174
+        width: 46
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e2abc0601d613370800000000000000
+      internalID: 8300535505331397349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_13
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 1156
+        width: 26
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73d9480838f8d7ad0800000000000000
+      internalID: -2702846406392767177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_14
+      rect:
+        serializedVersion: 2
+        x: 296
+        y: 1173
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bc9b1d525f5c7860800000000000000
+      internalID: 7528997484410674353
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_15
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 1181
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e675a663e1ca8f670800000000000000
+      internalID: 8572791136461674350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_16
+      rect:
+        serializedVersion: 2
+        x: 536
+        y: 1146
+        width: 24
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c22288e264992a570800000000000000
+      internalID: 8476505975372128812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_17
+      rect:
+        serializedVersion: 2
+        x: 890
+        y: 1144
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d54e42c51afe3a720800000000000000
+      internalID: 2856390064997721181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_18
+      rect:
+        serializedVersion: 2
+        x: 905
+        y: 1171
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e93f826b8a6cbaa0800000000000000
+      internalID: -6143918644753647136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_19
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 1156
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 571b876e9ae55ef30800000000000000
+      internalID: 4604190277865353589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_20
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 1144
+        width: 11
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05b4f379d5daa7de0800000000000000
+      internalID: -1334563722080859312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_21
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 1154
+        width: 23
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da049dca825c7d4c0800000000000000
+      internalID: -4262721743793602387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_22
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 1066
+        width: 59
+        height: 102
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2abc58e6a814ff6a0800000000000000
+      internalID: -6413335281536742494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_23
+      rect:
+        serializedVersion: 2
+        x: 462
+        y: 1144
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94683aa4a45502310800000000000000
+      internalID: 1378195263543543369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_24
+      rect:
+        serializedVersion: 2
+        x: 478
+        y: 1162
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 255576883b7e3ee90800000000000000
+      internalID: -6997494637729983150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_25
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 1096
+        width: 29
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80a553dc671c88b80800000000000000
+      internalID: -8392245189611791864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_26
+      rect:
+        serializedVersion: 2
+        x: 621
+        y: 1158
+        width: 25
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba8846c64a3a9e0d0800000000000000
+      internalID: -3393000917658466133
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_27
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 1154
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03329fb2bec639bb0800000000000000
+      internalID: -4930477409729699024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_28
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 1068
+        width: 118
+        height: 88
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cfe6a95d96275f90800000000000000
+      internalID: -6965055841449349176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_29
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 1140
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2c7495bc2cc2aaf0800000000000000
+      internalID: -386522125603406803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_30
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 1144
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9a839d1d5b06fa00800000000000000
+      internalID: 789831279206173343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_31
+      rect:
+        serializedVersion: 2
+        x: 436
+        y: 1124
+        width: 15
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc4c72c1341350cd0800000000000000
+      internalID: -2592611846176914229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_32
+      rect:
+        serializedVersion: 2
+        x: 506
+        y: 1128
+        width: 28
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37566c01538b81b10800000000000000
+      internalID: 1952512976519325043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_33
+      rect:
+        serializedVersion: 2
+        x: 534
+        y: 1132
+        width: 26
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 511f035b2a8ab7350800000000000000
+      internalID: 6015587144061481237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_34
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 1144
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecec91d840313cdf0800000000000000
+      internalID: -161264251387130162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_35
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 1126
+        width: 13
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b119b85e8a80037c0800000000000000
+      internalID: -4093762539781123813
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_36
+      rect:
+        serializedVersion: 2
+        x: 661
+        y: 1140
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 195f26901ac190060800000000000000
+      internalID: 6920093780404270481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_37
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 1084
+        width: 68
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7df3d396afd60b690800000000000000
+      internalID: -7588444449844412457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_38
+      rect:
+        serializedVersion: 2
+        x: 898
+        y: 1140
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 164f42ff0fd42a4d0800000000000000
+      internalID: -3124849493973601183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_39
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 1140
+        width: 16
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb96e4dccecf3ae10800000000000000
+      internalID: 2207886336328624574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_40
+      rect:
+        serializedVersion: 2
+        x: 953
+        y: 1140
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0ed116773198a740800000000000000
+      internalID: 5163536640170384906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_41
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 1080
+        width: 37
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1394c091110ffcc80800000000000000
+      internalID: -8300151631995188943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_42
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 1110
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0e3526830d7db5b0800000000000000
+      internalID: -5350983328157319667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_43
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 1124
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4deca3ae94166d470800000000000000
+      internalID: 8419023523505950420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_44
+      rect:
+        serializedVersion: 2
+        x: 201
+        y: 1098
+        width: 25
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b3872c80127a3e10800000000000000
+      internalID: 2178178785183499190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_45
+      rect:
+        serializedVersion: 2
+        x: 490
+        y: 1076
+        width: 82
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84a4ee5df66979400800000000000000
+      internalID: 330898504709720648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_46
+      rect:
+        serializedVersion: 2
+        x: 850
+        y: 998
+        width: 279
+        height: 140
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 088c77791ba87ec60800000000000000
+      internalID: 7847393371071432832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_47
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 1020
+        width: 100
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 122dc5cb724a39230800000000000000
+      internalID: 3644437014043742753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_48
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 1096
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca060b8535cf16a30800000000000000
+      internalID: 4206920961841193132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_49
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 1235
+        height: 1069
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 506da94c0813237d0800000000000000
+      internalID: -2940233177595455995
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_50
+      rect:
+        serializedVersion: 2
+        x: 70
+        y: 1042
+        width: 60
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad43e80387cd11b00800000000000000
+      internalID: 797661017790100698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_51
+      rect:
+        serializedVersion: 2
+        x: 540
+        y: 1056
+        width: 38
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2277bc31154497e20800000000000000
+      internalID: 3348782912941815586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_52
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 1064
+        width: 12
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 631ddcad85ac33a30800000000000000
+      internalID: 4193918160988918070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_53
+      rect:
+        serializedVersion: 2
+        x: 1131
+        y: 1052
+        width: 18
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a8019a90e2ec7140800000000000000
+      internalID: 4718895963871185064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_54
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 962
+        width: 108
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1f24a85f2cb97cf0800000000000000
+      internalID: -253964992433082593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_55
+      rect:
+        serializedVersion: 2
+        x: 1101
+        y: 723
+        width: 153
+        height: 306
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3faa60ef002c1ae0800000000000000
+      internalID: -1577350516924829893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_56
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 1008
+        width: 27
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72e25f0766f859360800000000000000
+      internalID: 7175799251429305895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_57
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 897
+        width: 69
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 283cc797ef81933d0800000000000000
+      internalID: -3226520176795270270
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_58
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 933
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 00301a74c10e54e40800000000000000
+      internalID: 5640160520416854784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_59
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 851
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 715540503c198c260800000000000000
+      internalID: 7118099477847889175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_60
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 851
+        width: 11
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b1961f6a5bf434d0800000000000000
+      internalID: -3155621073050496589
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_61
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 823
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 048244573e6332b70800000000000000
+      internalID: 8872996041402886208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_62
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 819
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 263389e7cb246c120800000000000000
+      internalID: 2433706025985520482
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_63
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 831
+        width: 15
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54c95b9a38fe1e090800000000000000
+      internalID: -8006855313721025467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_64
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 724
+        width: 5
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bbe9f7e13e0f1f00800000000000000
+      internalID: 1089605242355051443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_65
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 644
+        width: 19
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d61d7ca0756b7e20800000000000000
+      internalID: 3349382282484717273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_66
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 626
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c9ca3d88504fd7e0800000000000000
+      internalID: -1738600182070982207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_67
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 435
+        width: 118
+        height: 134
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b77c7262140db2af0800000000000000
+      internalID: -420013161997416581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_68
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 561
+        width: 9
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0aabaa0a87f3f3e0800000000000000
+      internalID: -2020999635502650867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_69
+      rect:
+        serializedVersion: 2
+        x: 1212
+        y: 546
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53ce3b8c00705c510800000000000000
+      internalID: 1568667745157114933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_70
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 494
+        width: 19
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b724f1e2537233640800000000000000
+      internalID: 5058429915827749499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_71
+      rect:
+        serializedVersion: 2
+        x: 1220
+        y: 505
+        width: 34
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac2b64fbad43de590800000000000000
+      internalID: -7643394878461267254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_72
+      rect:
+        serializedVersion: 2
+        x: 1222
+        y: 481
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 317caaa432ffcef40800000000000000
+      internalID: 5759258550541666067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_73
+      rect:
+        serializedVersion: 2
+        x: 1228
+        y: 481
+        width: 26
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5558efcc398b7f9d0800000000000000
+      internalID: -2740518903292721835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_74
+      rect:
+        serializedVersion: 2
+        x: 16
+        y: 391
+        width: 52
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 518e114fa7bc979a0800000000000000
+      internalID: -6234728480176478187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_75
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 433
+        width: 15
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc0b75b6830bb2730800000000000000
+      internalID: 3975464852450160847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_76
+      rect:
+        serializedVersion: 2
+        x: 1174
+        y: 402
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc20cbf901f60a0a0800000000000000
+      internalID: -6872370914177318193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_77
+      rect:
+        serializedVersion: 2
+        x: 39
+        y: 365
+        width: 26
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 819773a3ff0cf0ee0800000000000000
+      internalID: -1292602365606135528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_78
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 379
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b800d60ca1daf40d0800000000000000
+      internalID: -3436337660251275125
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_79
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 353
+        width: 5
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3aa407198d0edaa0800000000000000
+      internalID: -6134450759984174533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_80
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 329
+        width: 13
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ac5bd30345fdb290800000000000000
+      internalID: -7872866905397437278
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_81
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 294
+        width: 54
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6144b003ac93093d0800000000000000
+      internalID: -3201995794508200938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_82
+      rect:
+        serializedVersion: 2
+        x: 56
+        y: 290
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9084851f65aece420800000000000000
+      internalID: 2660759139006302217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_83
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 270
+        width: 35
+        height: 82
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 769fc3f88ccaf2a00800000000000000
+      internalID: 733995241681254759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_84
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 12
+        width: 261
+        height: 269
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a39155bbcb11fa20800000000000000
+      internalID: 3094284980714574757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_85
+      rect:
+        serializedVersion: 2
+        x: 1171
+        y: 270
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4b21800efb210000800000000000000
+      internalID: 329844906863439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_86
+      rect:
+        serializedVersion: 2
+        x: 1155
+        y: 224
+        width: 36
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70cd1bc2163015fb0800000000000000
+      internalID: -4660940423455187961
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_87
+      rect:
+        serializedVersion: 2
+        x: 632
+        y: 130
+        width: 58
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b14869cda9afa260800000000000000
+      internalID: 7111088900514791856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_88
+      rect:
+        serializedVersion: 2
+        x: 938
+        y: 124
+        width: 14
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 153750b2f745e0550800000000000000
+      internalID: 6128929048057181009
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_89
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 75
+        width: 121
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 874a90e5bd0db6f60800000000000000
+      internalID: 8028740401312146552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_90
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 113
+        width: 13
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0c32645689e60780800000000000000
+      internalID: -8717023265578402802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_91
+      rect:
+        serializedVersion: 2
+        x: 370
+        y: 115
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09ca87d2f9e834280800000000000000
+      internalID: -9060241211025478512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_92
+      rect:
+        serializedVersion: 2
+        x: 590
+        y: 109
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9412a61b13ac0850800000000000000
+      internalID: 6344625311797351583
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_93
+      rect:
+        serializedVersion: 2
+        x: 414
+        y: 97
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98fe994bd09b3c850800000000000000
+      internalID: 6396159364311936905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_94
+      rect:
+        serializedVersion: 2
+        x: 535
+        y: 97
+        width: 13
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 403e45ac3880b5560800000000000000
+      internalID: 7303440582839689988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_95
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 95
+        width: 7
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7915704f68f308cc0800000000000000
+      internalID: -3710896244101000809
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_96
+      rect:
+        serializedVersion: 2
+        x: 549
+        y: 107
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 261091ac96f65b670800000000000000
+      internalID: 8553865567413010786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_97
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 98
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ce0633097d0d0b50800000000000000
+      internalID: 6560915045544758985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_98
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 87
+        width: 9
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d01ad2b6d21a10fc0800000000000000
+      internalID: -3530363416438005491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_99
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 89
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4839b5f59a42c4df0800000000000000
+      internalID: -194740374015863932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_100
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 85
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff88364c452fc1c80800000000000000
+      internalID: -8350533163165710081
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_101
+      rect:
+        serializedVersion: 2
+        x: 297
+        y: 61
+        width: 18
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae9a4178be2e3ff10800000000000000
+      internalID: 2302433335727925738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_102
+      rect:
+        serializedVersion: 2
+        x: 317
+        y: 69
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8ae4323688912b80800000000000000
+      internalID: -8421282126070748533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_103
+      rect:
+        serializedVersion: 2
+        x: 321
+        y: 59
+        width: 16
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 886c2c877ca719ed0800000000000000
+      internalID: -2409009328523393400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_104
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 71
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e97c966a1e2a96260800000000000000
+      internalID: 7091378178314848158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_105
+      rect:
+        serializedVersion: 2
+        x: 950
+        y: 41
+        width: 64
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d59c89c536042320800000000000000
+      internalID: 2532155718573528535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_106
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 41
+        width: 21
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b774eeaeff0c76450800000000000000
+      internalID: 6082042027177822075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_107
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 49
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 074bd92ff69ea2d70800000000000000
+      internalID: 9019277870783902832
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_108
+      rect:
+        serializedVersion: 2
+        x: 374
+        y: 51
+        width: 21
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 018d201137906a180800000000000000
+      internalID: -9104579206871590896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_109
+      rect:
+        serializedVersion: 2
+        x: 376
+        y: 37
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d723a70b02b110b0800000000000000
+      internalID: -5759626687987636272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_110
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 55
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65d0d1f5a14333d30800000000000000
+      internalID: 4409925747995381078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_111
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 49
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45bb3b3becfbbcd90800000000000000
+      internalID: -7076351494983533740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_112
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 15
+        width: 35
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57cc87c29f2633eb0800000000000000
+      internalID: -4741337160358507403
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_113
+      rect:
+        serializedVersion: 2
+        x: 327
+        y: 30
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df2f856351fe82f60800000000000000
+      internalID: 8009914811663577853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_114
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 31
+        width: 20
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 088d83bb0ec4331e0800000000000000
+      internalID: -2219345663266072448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_115
+      rect:
+        serializedVersion: 2
+        x: 393
+        y: 23
+        width: 8
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17041504387a8a080800000000000000
+      internalID: -9175900058605764495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_116
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 37
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6749fca6d2eb9f70800000000000000
+      internalID: 9195192475859896173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_117
+      rect:
+        serializedVersion: 2
+        x: 514
+        y: 23
+        width: 42
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f4a8cb5af1ac8b20800000000000000
+      internalID: 3138061137024165111
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_118
+      rect:
+        serializedVersion: 2
+        x: 561
+        y: 13
+        width: 33
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dd3139af78beb900800000000000000
+      internalID: 702201450355310033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_119
+      rect:
+        serializedVersion: 2
+        x: 842
+        y: 31
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3bc4b4023a68d6160800000000000000
+      internalID: 7020415429320068275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_120
+      rect:
+        serializedVersion: 2
+        x: 914
+        y: 33
+        width: 29
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa54f75bbc73dc020800000000000000
+      internalID: 2363606727502284202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_121
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 31
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f6077242324b5c30800000000000000
+      internalID: 4349142648787240691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_122
+      rect:
+        serializedVersion: 2
+        x: 999
+        y: 30
+        width: 25
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f496c7d6481a2160800000000000000
+      internalID: 7001435263247750388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_123
+      rect:
+        serializedVersion: 2
+        x: 1021
+        y: 33
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1296ee8449b496100800000000000000
+      internalID: 101695566843373857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_124
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 15
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3d7d6c4643cf3480800000000000000
+      internalID: -8917194030472921798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_125
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 22
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 77484345892148770800000000000000
+      internalID: 8612028832896287863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_126
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 15
+        width: 9
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 982dd0f6a2e306f10800000000000000
+      internalID: 2260875364912714377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_127
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 15
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5220c661cca6a2010800000000000000
+      internalID: 1164860878410744357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_128
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 15
+        width: 16
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92b4c51771bc50420800000000000000
+      internalID: 2595704061795519273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_129
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 17
+        width: 11
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d1984c60dab64910800000000000000
+      internalID: 1821348503650603478
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_130
+      rect:
+        serializedVersion: 2
+        x: 963
+        y: 18
+        width: 25
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9b6206b1e8d08cc0800000000000000
+      internalID: -3710727629020435553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlainCotton_131
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 19
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66512288f4e5550a0800000000000000
+      internalID: -6893499958941313690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      PlainCotton_0: -7130650653185068650
+      PlainCotton_1: 7530187350107688594
+      PlainCotton_10: 1059680823894500933
+      PlainCotton_100: -8350533163165710081
+      PlainCotton_101: 2302433335727925738
+      PlainCotton_102: -8421282126070748533
+      PlainCotton_103: -2409009328523393400
+      PlainCotton_104: 7091378178314848158
+      PlainCotton_105: 2532155718573528535
+      PlainCotton_106: 6082042027177822075
+      PlainCotton_107: 9019277870783902832
+      PlainCotton_108: -9104579206871590896
+      PlainCotton_109: -5759626687987636272
+      PlainCotton_11: 8880547795074978606
+      PlainCotton_110: 4409925747995381078
+      PlainCotton_111: -7076351494983533740
+      PlainCotton_112: -4741337160358507403
+      PlainCotton_113: 8009914811663577853
+      PlainCotton_114: -2219345663266072448
+      PlainCotton_115: -9175900058605764495
+      PlainCotton_116: 9195192475859896173
+      PlainCotton_117: 3138061137024165111
+      PlainCotton_118: 702201450355310033
+      PlainCotton_119: 7020415429320068275
+      PlainCotton_12: 8300535505331397349
+      PlainCotton_120: 2363606727502284202
+      PlainCotton_121: 4349142648787240691
+      PlainCotton_122: 7001435263247750388
+      PlainCotton_123: 101695566843373857
+      PlainCotton_124: -8917194030472921798
+      PlainCotton_125: 8612028832896287863
+      PlainCotton_126: 2260875364912714377
+      PlainCotton_127: 1164860878410744357
+      PlainCotton_128: 2595704061795519273
+      PlainCotton_129: 1821348503650603478
+      PlainCotton_13: -2702846406392767177
+      PlainCotton_130: -3710727629020435553
+      PlainCotton_131: -6893499958941313690
+      PlainCotton_14: 7528997484410674353
+      PlainCotton_15: 8572791136461674350
+      PlainCotton_16: 8476505975372128812
+      PlainCotton_17: 2856390064997721181
+      PlainCotton_18: -6143918644753647136
+      PlainCotton_19: 4604190277865353589
+      PlainCotton_2: 618182010656189546
+      PlainCotton_20: -1334563722080859312
+      PlainCotton_21: -4262721743793602387
+      PlainCotton_22: -6413335281536742494
+      PlainCotton_23: 1378195263543543369
+      PlainCotton_24: -6997494637729983150
+      PlainCotton_25: -8392245189611791864
+      PlainCotton_26: -3393000917658466133
+      PlainCotton_27: -4930477409729699024
+      PlainCotton_28: -6965055841449349176
+      PlainCotton_29: -386522125603406803
+      PlainCotton_3: -2886878959550667535
+      PlainCotton_30: 789831279206173343
+      PlainCotton_31: -2592611846176914229
+      PlainCotton_32: 1952512976519325043
+      PlainCotton_33: 6015587144061481237
+      PlainCotton_34: -161264251387130162
+      PlainCotton_35: -4093762539781123813
+      PlainCotton_36: 6920093780404270481
+      PlainCotton_37: -7588444449844412457
+      PlainCotton_38: -3124849493973601183
+      PlainCotton_39: 2207886336328624574
+      PlainCotton_4: 8782984183522284990
+      PlainCotton_40: 5163536640170384906
+      PlainCotton_41: -8300151631995188943
+      PlainCotton_42: -5350983328157319667
+      PlainCotton_43: 8419023523505950420
+      PlainCotton_44: 2178178785183499190
+      PlainCotton_45: 330898504709720648
+      PlainCotton_46: 7847393371071432832
+      PlainCotton_47: 3644437014043742753
+      PlainCotton_48: 4206920961841193132
+      PlainCotton_49: -2940233177595455995
+      PlainCotton_5: -8885845843718820462
+      PlainCotton_50: 797661017790100698
+      PlainCotton_51: 3348782912941815586
+      PlainCotton_52: 4193918160988918070
+      PlainCotton_53: 4718895963871185064
+      PlainCotton_54: -253964992433082593
+      PlainCotton_55: -1577350516924829893
+      PlainCotton_56: 7175799251429305895
+      PlainCotton_57: -3226520176795270270
+      PlainCotton_58: 5640160520416854784
+      PlainCotton_59: 7118099477847889175
+      PlainCotton_6: 2216710247344937740
+      PlainCotton_60: -3155621073050496589
+      PlainCotton_61: 8872996041402886208
+      PlainCotton_62: 2433706025985520482
+      PlainCotton_63: -8006855313721025467
+      PlainCotton_64: 1089605242355051443
+      PlainCotton_65: 3349382282484717273
+      PlainCotton_66: -1738600182070982207
+      PlainCotton_67: -420013161997416581
+      PlainCotton_68: -2020999635502650867
+      PlainCotton_69: 1568667745157114933
+      PlainCotton_7: -3183760141627536651
+      PlainCotton_70: 5058429915827749499
+      PlainCotton_71: -7643394878461267254
+      PlainCotton_72: 5759258550541666067
+      PlainCotton_73: -2740518903292721835
+      PlainCotton_74: -6234728480176478187
+      PlainCotton_75: 3975464852450160847
+      PlainCotton_76: -6872370914177318193
+      PlainCotton_77: -1292602365606135528
+      PlainCotton_78: -3436337660251275125
+      PlainCotton_79: -6134450759984174533
+      PlainCotton_8: 8931774461083801753
+      PlainCotton_80: -7872866905397437278
+      PlainCotton_81: -3201995794508200938
+      PlainCotton_82: 2660759139006302217
+      PlainCotton_83: 733995241681254759
+      PlainCotton_84: 3094284980714574757
+      PlainCotton_85: 329844906863439
+      PlainCotton_86: -4660940423455187961
+      PlainCotton_87: 7111088900514791856
+      PlainCotton_88: 6128929048057181009
+      PlainCotton_89: 8028740401312146552
+      PlainCotton_9: -3630266988389669138
+      PlainCotton_90: -8717023265578402802
+      PlainCotton_91: -9060241211025478512
+      PlainCotton_92: 6344625311797351583
+      PlainCotton_93: 6396159364311936905
+      PlainCotton_94: 7303440582839689988
+      PlainCotton_95: -3710896244101000809
+      PlainCotton_96: 8553865567413010786
+      PlainCotton_97: 6560915045544758985
+      PlainCotton_98: -3530363416438005491
+      PlainCotton_99: -194740374015863932
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
